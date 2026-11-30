@@ -1,0 +1,197 @@
+{{/* Search & filter lowongan (Tahap 11). Dipakai di beranda dan halaman daftar. */}}
+{{ $searchIndex := index site.Data "search-index" | default (index site.Data "search_index" | default slice) }}
+{{ $searchIndexJSON := $searchIndex | jsonify }}
+{{ $searchIndexFile := resources.FromString "search-index.json" $searchIndexJSON }}
+<section
+  class="search-filter"
+  role="search"
+  aria-labelledby="search-heading"
+  data-search-root
+  data-search-index="{{ $searchIndexFile.RelPermalink }}"
+>
+  <h2 id="search-heading" class="search-filter__heading">Cari lowongan</h2>
+
+  <div class="search-filter__search">
+    <div class="search-filter__input-wrap">
+      <label for="search-input" class="search-filter__sr-only">Cari lowongan</label>
+      <span class="material-symbols-outlined search-filter__icon" aria-hidden="true">search</span>
+      <input
+        id="search-input"
+        type="search"
+        data-search-input
+        placeholder="Cari lowongan..."
+        aria-label="Cari lowongan"
+        aria-describedby="search-hint"
+        autocomplete="off"
+      >
+    </div>
+    <button type="button" class="search-filter__submit" data-search-submit aria-label="Terapkan pencarian">Cari</button>
+  </div>
+  <p id="search-hint" class="search-filter__sr-only">Hasil lowongan diperbarui otomatis setelah mengetik atau memilih filter.</p>
+
+  <div class="search-filter__filters" role="group" aria-label="Filter lowongan">
+    <div class="search-filter__field">
+      <label for="filter-lokasi" class="search-filter__sr-only">Filter lokasi</label>
+      <select id="filter-lokasi" data-filter-lokasi aria-label="Filter lokasi">
+        <option value="">Semua Lokasi</option>
+      </select>
+    </div>
+
+    <div class="search-filter__field">
+      <label for="filter-tipe" class="search-filter__sr-only">Filter tipe kerja</label>
+      <select id="filter-tipe" data-filter-tipe aria-label="Filter tipe kerja">
+        <option value="">Semua Tipe</option>
+      </select>
+    </div>
+
+    <div class="search-filter__field">
+      <label for="filter-gaji" class="search-filter__sr-only">Filter rentang gaji</label>
+      <select id="filter-gaji" data-filter-gaji aria-label="Filter rentang gaji">
+        <option value="">Semua Gaji</option>
+      </select>
+    </div>
+
+    <div class="search-filter__field">
+      <label for="filter-skill" class="search-filter__sr-only">Filter skill</label>
+      <select id="filter-skill" data-filter-skill aria-label="Filter skill">
+        <option value="">Semua Skill</option>
+      </select>
+    </div>
+
+    <div class="search-filter__field">
+      <label for="filter-sumber" class="search-filter__sr-only">Filter sumber</label>
+      <select id="filter-sumber" data-filter-sumber aria-label="Filter sumber">
+        <option value="">Semua Sumber</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="search-filter__feedback">
+    <p data-search-status class="search-filter__status" role="status" aria-live="polite" aria-atomic="true">Menyiapkan hasil lowongan…</p>
+    <p data-search-empty hidden class="search-filter__empty">Tidak ada lowongan yang cocok. Ubah kata kunci atau pilih filter lain.</p>
+  </div>
+
+  <script type="application/json" id="searchIndexData">{{ $searchIndexJSON | safeJS }}</script>
+</section>
+
+{{ with resources.Get "js/search.js" }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+
+<style>
+  .search-filter {
+    background: #f7f8fc;
+    border: 1px solid rgba(188, 202, 192, .45);
+    border-radius: 16px;
+    padding: 16px;
+    color: #131b2e;
+  }
+  .search-filter__heading {
+    margin: 0 0 12px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .search-filter__search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .search-filter__input-wrap {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .search-filter__icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    transform: translateY(-50%);
+    color: #006948;
+    pointer-events: none;
+  }
+  .search-filter__input-wrap input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px 10px 40px;
+    border: 1px solid rgba(188, 202, 192, .45);
+    border-radius: 12px;
+    background: #fff;
+    color: #131b2e;
+    font: 500 14px/1.4 "Inter", sans-serif;
+  }
+  .search-filter__submit {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #087f5b, #066a4c);
+    color: #fff;
+    font: 700 13px/1 "Plus Jakarta Sans", sans-serif;
+    cursor: pointer;
+  }
+  .search-filter__input-wrap input:focus,
+  .search-filter__submit:focus-visible,
+  .search-filter__field select:focus-visible {
+    outline: 3px solid #087f5b;
+    outline-offset: 2px;
+  }
+  .search-filter__filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .search-filter__field {
+    min-width: 0;
+  }
+  .search-filter__field select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 9px 34px 9px 11px;
+    border: 1px solid rgba(188, 202, 192, .45);
+    border-radius: 12px;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%233d4a42' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 10px center/18px;
+    appearance: none;
+    color: #131b2e;
+    font: 500 13px/1.4 "Inter", sans-serif;
+    text-overflow: ellipsis;
+  }
+  .search-filter__feedback {
+    min-height: 20px;
+    margin-top: 10px;
+  }
+  .search-filter__status {
+    margin: 0;
+    color: #3d4a42;
+    font: 500 12px/1.4 "Inter", sans-serif;
+  }
+  .search-filter__empty {
+    margin: 0;
+    color: #3d4a42;
+    font: 500 12px/1.4 "Inter", sans-serif;
+  }
+  .search-filter__sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  @media (min-width: 640px) {
+    .search-filter__filters {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1024px) {
+    .search-filter__filters {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+</style>

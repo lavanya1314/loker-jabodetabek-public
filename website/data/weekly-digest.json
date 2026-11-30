@@ -1,0 +1,38 @@
+{
+  "diperbarui": null,
+  "periode_mulai": null,
+  "periode_selesai": null,
+  "statistik": {
+    "total": 0,
+    "rata_rata_gaji": null,
+    "gaji_diketahui": 0,
+    "top_perusahaan": [],
+    "top_skill": [],
+    "per_kategori": {
+      "IT": 0,
+      "Non-IT": 0
+    },
+    "per_lokasi": {
+      "Jakarta": 0,
+      "Bogor": 0,
+      "Depok": 0,
+      "Bekasi": 0,
+      "Tangerang": 0,
+      "Lainnya": 0
+    }
+  },
+  "kategori": {
+    "IT": [],
+    "Non-IT": []
+  },
+  "lokasi": {
+    "Jakarta": [],
+    "Bogor": [],
+    "Depok": [],
+    "Bekasi": [],
+    "Tangerang": [],
+    "Lainnya": []
+  },
+  "lowongan": [],
+  "html_email": ""
+}

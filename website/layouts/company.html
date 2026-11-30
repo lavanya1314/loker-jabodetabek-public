@@ -1,0 +1,107 @@
+{{/* Company page layout — Tahap 12 */}}
+{{ define "main" }}
+<main class="min-h-screen bg-surface-container-lowest">
+  <!-- Company Header -->
+  <header class="bg-surface-container relative overflow-hidden">
+    <div class="container mx-auto px-4 py-8 md:py-12">
+      <div class="flex flex-col md:flex-row md:items-center gap-6">
+        <!-- Logo -->
+        {{ $logo := .Params.logo_url | default .Params.logo | default "" }}
+        {{ $ilustrasi := .Params.ilustrasi_url | default "" }}
+        {{ if and $ilustrasi (in $ilustrasi "-kartu.") }}{{ $ilustrasi = "" }}{{ end }}
+        {{ $gambar := $logo }}{{ if not $gambar }}{{ $gambar = $ilustrasi }}{{ end }}
+        {{ $namaPerusahaan := .Params.nama | default .Title | default "Loker" }}
+        {{ $mono := "" }}{{- range $i, $w := split (printf "%v" $namaPerusahaan) " " -}}{{- if and (lt $i 3) (gt (len $w) 0) -}}{{- $mono = printf "%s%s" $mono (upper (substr $w 0 1)) -}}{{- end -}}{{- end -}}
+        <div class="flex-shrink-0">
+          {{ if $gambar }}
+            <div class="h-20 w-20 md:h-24 md:w-24 rounded-xl bg-white border border-outline-variant/40 p-1.5 shadow-lg flex items-center justify-center overflow-hidden">
+              <img src="{{ $gambar | relURL }}" alt="Logo {{ $namaPerusahaan }}" class="h-full w-full object-contain">
+            </div>
+          {{ else }}
+            <div class="mono h-20 w-20 md:h-24 md:w-24 rounded-xl flex items-center justify-center text-2xl md:text-3xl font-extrabold uppercase shadow-sm">
+              <span>{{ $mono }}</span>
+            </div>
+          {{ end }}
+        </div>
+        
+        <!-- Info -->
+        <div class="flex-1 min-w-0 text-center md:text-left">
+          <div class="flex items-center justify-center md:justify-start gap-2 mb-2">
+            <h1 class="text-2xl md:text-3xl font-bold text-on-surface">{{ .Params.nama }}</h1>
+            {{ if eq .Params.verifikasi_status "terverifikasi" }}
+              <span class="inline-flex items-center gap-1 rounded-full bg-green-100 px-3 py-1 text-sm font-medium text-green-800" aria-label="Perusahaan terverifikasi">
+                <span class="material-symbols-outlined text-base">verified</span>
+                Terverifikasi
+              </span>
+            {{ else }}
+              <span class="inline-flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-800" aria-label="Belum terverifikasi">
+                <span class="material-symbols-outlined text-base">warning</span>
+                Belum Terverifikasi
+              </span>
+            {{ end }}
+          </div>
+          
+          {{ if .Params.deskripsi }}
+            <p class="mt-2 text-on-surface-variant max-w-2xl mx-auto md:mx-0">{{ .Params.deskripsi }}</p>
+          {{ end }}
+          
+          <div class="mt-4 flex flex-wrap items-center justify-center md:justify-start gap-4 text-sm text-on-surface-variant">
+            {{ if .Params.rata_gaji_text }}
+              <span class="inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-base">attach_money</span>
+                Rata-rata gaji: {{ .Params.rata_gaji_text }}
+              </span>
+            {{ end }}
+            <span class="inline-flex items-center gap-1">
+              <span class="material-symbols-outlined text-base">work_outline</span>
+              {{ .Params.lowongan_count }} lowongan aktif
+            </span>
+            {{ if .Params.website }}
+              <a href="{{ .Params.website }}" target="_blank" rel="noopener noreferrer" 
+                 class="inline-flex items-center gap-1 text-primary hover:underline" aria-label="Website perusahaan">
+                <span class="material-symbols-outlined text-base">language</span>
+                Website
+              </a>
+            {{ end }}
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Lowongan List -->
+  <section class="container mx-auto px-4 py-8">
+    <div class="mb-6">
+      <h2 class="text-xl font-bold text-on-surface">Lowongan di {{ .Params.nama }}</h2>
+      <p class="text-on-surface-variant mt-1">{{ .Params.lowongan_count }} lowongan ditemukan</p>
+    </div>
+
+    {{ $posts := where site.RegularPages "Section" "posts" }}
+    {{ $companyPosts := where $posts "Params.perusahaan" .Params.nama }}
+    
+    {{ if gt (len $companyPosts) 0 }}
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" role="list" aria-label="Daftar lowongan">
+        {{ range $companyPosts }}
+          {{ partial "card.html" . }}
+        {{ end }}
+      </div>
+    {{ else }}
+      <div class="text-center py-12 text-on-surface-variant">
+        <span class="material-symbols-outlined text-4xl mb-2 block">work_off</span>
+        <p>Tidak ada lowongan aktif saat ini</p>
+      </div>
+    {{ end }}
+  </section>
+</main>
+
+{{/* JSON-LD Organization */}}
+{{ $org := dict
+  "@context" "https://schema.org"
+  "@type" "Organization"
+  "name" .Params.nama
+  "url" .Params.website
+  "logo" (printf "%s%s" site.BaseURL .Params.logo_url)
+  "description" .Params.deskripsi
+}}
+<script type="application/ld+json">{{ $org | jsonify }}</script>
+{{ end }}

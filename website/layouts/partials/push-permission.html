@@ -1,0 +1,10 @@
+{{/* Push permission partial — include in baseof.html head (Tahap 15).
+     Injects VAPID public key for push-notifications.js and loads push script. */}}
+{{ $vapidKey := "" }}
+{{ with site.Params.vapidPublicKey }}{{ $vapidKey = . }}{{ end }}
+{{ if not $vapidKey }}{{ $vapidKey = getenv "VAPID_PUBLIC_KEY" }}{{ end }}
+{{ if $vapidKey }}
+<script type="application/json" id="vapid-public-key">{{ $vapidKey | safeJS }}</script>
+{{ end }}
+{{ with resources.Get "js/push-notifications.js" }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+<meta name="application-name" content="Loker Jabodetabek"/>

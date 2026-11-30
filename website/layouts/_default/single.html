@@ -3,8 +3,12 @@
 {{ $bumn := .Params.bumn }}
 {{ $perusahaan := .Params.perusahaan | default "Perusahaan tidak disebutkan" }}
 {{ $gaji := .Params.gaji }}
-{{ $logo := "images/logo-placeholder.svg" | relURL }}
-{{ with .Params.logo_url }}{{ $logo = . | relURL }}{{ end }}
+{{/* Urutan wadah logo hero: logo_url/logo -> ilustrasi_url (kecuali -kartu.) -> monogram inisial PT (last resort; aturan-web.md bagian 1) */}}
+{{ $logo := .Params.logo_url | default .Params.logo | default "" }}
+{{ $ilustrasi := .Params.ilustrasi_url | default "" }}
+{{ if and $ilustrasi (in $ilustrasi "-kartu.") }}{{ $ilustrasi = "" }}{{ end }}
+{{ $gambar := $logo }}{{ if not $gambar }}{{ $gambar = $ilustrasi }}{{ end }}
+{{ $mono := "" }}{{- range $i, $w := split (printf "%v" $perusahaan) " " -}}{{- if and (lt $i 3) (gt (len $w) 0) -}}{{- $mono = printf "%s%s" $mono (upper (substr $w 0 1)) -}}{{- end -}}{{- end -}}
 {{/* Badge BARU/URGENT/BUMN & views pada hero diisi otomatis oleh assets/js/badge.js dari data-ts
      (BARU & URGENT hidup <24 jam, mati tepat di 24 jam) + data-urgent (URGENT murni) + data-bumn (permanen).
      Tidak ada logika deadline/batas lamaran di template ini. */}}
@@ -24,7 +28,7 @@
 
       <section class="card hero" data-ts="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}" data-urgent="{{ if .Params.urgent }}1{{ else }}0{{ end }}" data-bumn="{{ if .Params.bumn }}1{{ else }}0{{ end }}" data-verified="{{ if .Params.terverifikasi }}1{{ else }}0{{ end }}">
         <div class="hero-in">
-          <div class="logo" data-perusahaan="{{ $perusahaan }}"><img src="{{ $logo }}" alt="Logo {{ $perusahaan }}" width="84" height="84"/></div>
+          <div class="logo{{ if not $gambar }} mono{{ end }}" data-perusahaan="{{ $perusahaan }}">{{ with $gambar }}<img src="{{ . | relURL }}" alt="Logo {{ $perusahaan }}" width="120" height="120" loading="lazy"/>{{ else }}<span class="mono">{{ $mono }}</span>{{ end }}</div>
           <div class="hero-txt">
             <div class="badges badge-row" hidden></div>
             <div class="flex items-center gap-1">
@@ -32,9 +36,6 @@
               {{ if .Params.terverifikasi }}<span class="material-symbols-outlined text-[16px] text-primary" title="Terverifikasi" aria-label="Terverifikasi" role="img">verified</span>{{ end }}
             </div>
             <h1>{{ .Title }}</h1>
-            {{ if .Params.terverifikasi }}
-            <span class="bdg bdg-valid"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span>VALID</span>
-            {{ end }}
             <div class="chips">
               {{ with .Params.lokasi }}<span class="chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>{{ . }}</span>{{ end }}
               {{ with .Params.bidang }}<span class="chip"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>{{ . }}</span>{{ end }}
@@ -60,21 +61,29 @@
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6a1 1 0 011 1v1H8V5a1 1 0 011-1z"/><path d="M8 6H6a2 2 0 00-2 2v11a2 2 0 002 2h12a2 2 0 002-2V8a2 2 0 00-2-2h-2"/><path d="M8 12h8M8 16h5"/></svg></span>
           Uraian Tugas &amp; Tanggung Jawab
         </h2>
-        {{ with .Params.tugas }}
-        <ol class="list">{{ range . }}<li>{{ . }}</li>{{ end }}</ol>
+        {{/* Saringan tampilan: buang poin sampah (pengulangan judul posisi & sub-judul mentah hasil scraping) — aturan-web.md bagian 2.
+             Pembersihan data utama di sisi bot (sesi lain); ini filter tampilan agar poin 1,2,dst berisi rincian nyata. */}}
+        {{ $jLower := lower (printf "%v" .Title) }}
+        {{ $sampahPola := `(?i)^\s*(job requirement|job description|requirements?|responsibilities|qualifications?|kualifikasi|persyaratan|deskripsi pekerjaan|uraian tugas|tanggung jawab|benefit)s?\b` }}
+        {{ $lolosTugas := slice }}
+        {{ $tugasMentah := .Params.tugas | default slice }}
+        {{ range $tugasMentah }}{{ $t := trim (replaceRE "<[^>]*>" "" (printf "%v" .)) " .-\n\t\r" }}{{ $tl := lower $t }}{{ if and (not (findRE $sampahPola (printf "%v" .))) (ne $tl $jLower) (not (and (lt (len (findRE `(?i)[a-z0-9’'\-\.]+` $t)) 6) (in $tl $jLower))) }}{{ $lolosTugas = $lolosTugas | append $t }}{{ end }}{{ end }}
+        {{ $lolosKual := slice }}
+        {{ $kualMentah := .Params.kualifikasi | default slice }}
+        {{ range $kualMentah }}{{ $t := trim (replaceRE "<[^>]*>" "" (printf "%v" .)) " .-\n\t\r" }}{{ $tl := lower $t }}{{ if and (not (findRE $sampahPola (printf "%v" .))) (ne $tl $jLower) (not (and (lt (len (findRE `(?i)[a-z0-9’'\-\.]+` $t)) 6) (in $tl $jLower))) }}{{ $lolosKual = $lolosKual | append $t }}{{ end }}{{ end }}
+
+        {{ with $tugasMentah }}
+        {{ if $lolosTugas }}<ol class="list">{{ range $lolosTugas }}<li>{{ . }}</li>{{ end }}</ol>{{ else }}<div class="job-body">{{ $.Content }}</div>{{ end }}
         {{ else }}
         <div class="job-body">{{ .Content }}</div>
         {{ end }}
 
-        {{ with .Params.kualifikasi }}
+        {{ with $lolosKual }}
         <h3 class="sub">Kualifikasi</h3>
         <ol class="list">{{ range . }}<li>{{ . }}</li>{{ end }}</ol>
         {{ end }}
 
-        {{ with .Params.benefit }}
-        <h3 class="sub">Benefit</h3>
-        <ol class="list">{{ range . }}<li>{{ . }}</li>{{ end }}</ol>
-        {{ end }}
+        {{ with .Params.benefit }}<h3 class="sub">Benefit</h3><ol class="list">{{ range . }}<li>{{ . }}</li>{{ end }}</ol>{{ end }}
       </article>
 
       <aside class="warn" role="note">
@@ -141,18 +150,11 @@
       var wrap = e.target.closest('.logo[data-perusahaan]');
       var nama = wrap.dataset.perusahaan;
       if (nama) {
-        var huruf = nama.split(' ').map(function (w) { return w[0]; }).slice(0, 3).join('');
+        var huruf = nama.split(/\s+/).map(function (w) { return w[0] || ''; }).slice(0, 3).join('').toUpperCase() || 'LK';
         var span = document.createElement('span');
+        span.className = 'mono';
         span.textContent = huruf;
-        span.style.color = 'var(--on-primary-fixed)';
-        span.style.fontWeight = '600';
-        span.style.fontFamily = 'var(--font-label)';
-        span.style.display = 'flex';
-        span.style.alignItems = 'center';
-        span.style.justifyContent = 'center';
-        span.style.width = '100%';
-        span.style.height = '100%';
-        e.target.style.display = 'none';
+        wrap.classList.add('mono');
         wrap.textContent = '';
         wrap.appendChild(span);
       }

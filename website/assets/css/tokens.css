@@ -11,6 +11,7 @@
   --line-rgba:rgba(188,202,192,.45);
   --text-main:#131b2e;
   --text-secondary:#3d4a42;
+  --font-label:'Plus Jakarta Sans', 'Inter', sans-serif;
 }
 
 /* Scrollbar 14.2 */
@@ -19,5 +20,49 @@
 body.modal-open { overflow: hidden; }
 ::-webkit-scrollbar-track { background: var(--info-chip); }
 ::-webkit-scrollbar-thumb { background: var(--primary-green); border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: var(--primary-green-dark); }/* Badge VALID 14.10 */
-.bdg-valid{background:#dff3ea;color:#1e40af;border:1px solid #93c5fd}
+::-webkit-scrollbar-thumb:hover { background: var(--primary-green-dark); }
+
+/* Wadah logo kartu beranda: 80x80, sudut 12px, aspect-ratio 1:1.
+   Isi: logo PT asli / emblem 1:1 seragam Telegram (object-fit: contain), atau monogram inisial PT (last resort). */
+.logo-box {
+  width: 80px;
+  height: 80px;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid var(--line-rgba);
+  padding: 4px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.logo-box.mono {
+  background: var(--primary-green-light2);
+  border-color: transparent;
+  padding: 0;
+  color: var(--primary-green);
+  font-family: var(--font-label);
+  font-weight: 800;
+  font-size: 26px;
+  letter-spacing: .25px;
+  text-transform: uppercase;
+}
+
+/* Monogram inisial PT (kotak logo cadangan bila field logo kosong) — token warna #dff3ea/#006948.
+   Huruf kapital tebal di tengah, tanpa broken image (aturan-web.md bagian 1). */
+.mono {
+  background: var(--primary-green-light2);
+  color: var(--primary-green);
+  font-family: var(--font-label);
+  font-weight: 800;
+  letter-spacing: .25px;
+  user-select: none;
+}

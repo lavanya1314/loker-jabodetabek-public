@@ -1,0 +1,52 @@
+{{/* PWA: manifest link, theme-color, apple-touch-icon, SW registration.
+     Include di <head> baseof.html sebelum </head>. */}}
+<link rel="manifest" href="{{ "manifest.json" | relURL }}">
+<meta name="theme-color" content="#006948" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#006948" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="{{ "images/icon-192.png" | relURL }}">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ "images/icon-192.png" | relURL }}">
+<link rel="icon" type="image/png" sizes="512x512" href="{{ "images/icon-512.png" | relURL }}">
+
+{{/* Service Worker registration */}}
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function() {
+      navigator.serviceWorker.register('{{ "sw.js" | relURL }}')
+        .then(function(reg) {
+          console.log('[PWA] SW registered:', reg.scope);
+          reg.addEventListener('updatefound', function() {
+            var newWorker = reg.installing;
+            newWorker.addEventListener('statechange', function() {
+              if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                console.log('[PWA] New content available, please refresh.');
+                if (window.dispatchEvent) {
+                  window.dispatchEvent(new CustomEvent('pwa-update-available', { detail: reg }));
+                }
+              }
+            });
+          });
+        })
+        .catch(function(err) {
+          console.error('[PWA] SW registration failed:', err);
+        });
+
+    navigator.serviceWorker.addEventListener('controllerchange', function() {
+      if (!window.pwaReloaded) {
+        window.pwaReloaded = true;
+        window.location.reload();
+      }
+    });
+
+    navigator.serviceWorker.ready.then(function(reg) {
+      if (reg.pushManager) {
+        reg.pushManager.getSubscription().then(function(sub) {
+          if (!sub && window.dispatchEvent) {
+            window.dispatchEvent(new CustomEvent('pwa-push-available'));
+          }
+        });
+      }
+    });
+    });
+  }
+</script>
+{{ with resources.Get "js/pwa-install.js" }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
