@@ -1,6 +1,6 @@
 ---
 title: "Nusantara Sakti Group"
-date: "2026-12-04T05:59:06.646583+00:00"
+date: "2026-12-05T05:57:49.071408+00:00"
 slug: "nusantara-sakti-group"
 nama: "Nusantara Sakti Group"
 logo_url: "/logos/sales-counter-ivaro-cab-graha-raya-nusantara-sakti-group-2c43c06b.jpg"

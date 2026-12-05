@@ -1,6 +1,6 @@
 ---
 title: "PT Kredivo Finance Indonesia"
-date: "2026-12-04T05:59:06.646815+00:00"
+date: "2026-12-05T05:57:49.072658+00:00"
 slug: "pt-kredivo-finance-indonesia"
 nama: "PT Kredivo Finance Indonesia"
 logo_url: "/logos/sales-promotor-kredivo-bogor-pt-kredivo-finance-indonesia-29497ddf.jpg"

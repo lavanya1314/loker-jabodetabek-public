@@ -1,6 +1,6 @@
 ---
 title: "PT. Qollabo Abadi Nusantara"
-date: "2026-12-04T05:59:06.645290+00:00"
+date: "2026-12-05T05:57:49.062868+00:00"
 slug: "pt-qollabo-abadi-nusantara"
 nama: "PT. Qollabo Abadi Nusantara"
 logo_url: "/logos/event-account-executive-pt-qollabo-abadi-nusantara-9d614253.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "KOPERASI BERSAMA ASTHA GUNA SEJAHTERA"
-date: "2026-12-04T05:59:06.647778+00:00"
+date: "2026-12-05T05:57:49.078066+00:00"
 slug: "koperasi-bersama-astha-guna-sejahtera"
 nama: "KOPERASI BERSAMA ASTHA GUNA SEJAHTERA"
 logo_url: "/logos/unit-manager-development-program-koperasi-bersama-astha-guna-sejahtera-58645032.png"

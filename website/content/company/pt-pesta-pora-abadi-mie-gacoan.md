@@ -1,6 +1,6 @@
 ---
 title: "PT Pesta Pora Abadi (Mie Gacoan)"
-date: "2026-12-04T05:59:06.647691+00:00"
+date: "2026-12-05T05:57:49.077557+00:00"
 slug: "pt-pesta-pora-abadi-mie-gacoan"
 nama: "PT Pesta Pora Abadi (Mie Gacoan)"
 logo_url: "/logos/technical-trainer-kitchen-equipment-utilities-pt-pesta-pora-abadi-mie--824a33ea.png"

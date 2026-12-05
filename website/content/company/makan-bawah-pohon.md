@@ -1,6 +1,6 @@
 ---
 title: "MAKAN BAWAH POHON"
-date: "2026-12-04T05:59:06.647595+00:00"
+date: "2026-12-05T05:57:49.077036+00:00"
 slug: "makan-bawah-pohon"
 nama: "MAKAN BAWAH POHON"
 logo_url: "/logos/supervisor-makan-bawah-pohon-961cae14.png"

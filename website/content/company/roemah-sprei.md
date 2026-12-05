@@ -1,6 +1,6 @@
 ---
 title: "ROEMAH SPREI"
-date: "2026-12-04T05:59:06.647273+00:00"
+date: "2026-12-05T05:57:49.075183+00:00"
 slug: "roemah-sprei"
 nama: "ROEMAH SPREI"
 logo_url: "/logos/spg-store-mall-roemah-sprei-792285fc.jpg"

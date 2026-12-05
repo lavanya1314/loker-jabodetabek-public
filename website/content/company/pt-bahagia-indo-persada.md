@@ -1,6 +1,6 @@
 ---
 title: "PT BAHAGIA INDO PERSADA"
-date: "2026-12-04T05:59:06.645504+00:00"
+date: "2026-12-05T05:57:49.064190+00:00"
 slug: "pt-bahagia-indo-persada"
 nama: "PT BAHAGIA INDO PERSADA"
 logo_url: "/logos/graphic-designer-editor-pt-bahagia-indo-persada-07cfc63d.png"
