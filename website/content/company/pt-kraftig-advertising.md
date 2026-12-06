@@ -1,6 +1,6 @@
 ---
 title: "PT Kraftig Advertising"
-date: "2026-12-05T05:57:49.071160+00:00"
+date: "2026-12-06T05:54:42.651656+00:00"
 slug: "pt-kraftig-advertising"
 nama: "PT Kraftig Advertising"
 logo_url: "/logos/sales-consultant-pt-kraftig-advertising-3e4b048a.png"

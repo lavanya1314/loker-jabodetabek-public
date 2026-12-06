@@ -1,6 +1,6 @@
 ---
 title: "PT Kekal Abadi Packindo (ESM)"
-date: "2026-12-05T05:57:49.065677+00:00"
+date: "2026-12-06T05:54:42.643329+00:00"
 slug: "pt-kekal-abadi-packindo-esm"
 nama: "PT Kekal Abadi Packindo (ESM)"
 logo_url: "/logos/hr-recruitment-specialist-pt-kekal-abadi-packindo-esm-f67e2aac.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Nusapala Group"
-date: "2026-12-05T05:57:49.065925+00:00"
+date: "2026-12-06T05:54:42.643733+00:00"
 slug: "pt-nusapala-group"
 nama: "PT Nusapala Group"
 logo_url: "/logos/kepala-divisi-hr-compensation-benefit-pt-nusapala-group-106f0780.png"

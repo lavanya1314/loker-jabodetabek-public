@@ -1,6 +1,6 @@
 ---
 title: "MYPRO Auto Detailing"
-date: "2026-12-05T05:57:49.056177+00:00"
+date: "2026-12-06T05:54:42.633977+00:00"
 slug: "mypro-auto-detailing"
 nama: "MYPRO Auto Detailing"
 logo_url: "/logos/admin-sales-marketing-mypro-auto-detailing-b3fbe420.webp"

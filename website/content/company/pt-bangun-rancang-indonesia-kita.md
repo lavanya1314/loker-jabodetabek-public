@@ -1,6 +1,6 @@
 ---
 title: "PT. Bangun Rancang Indonesia Kita"
-date: "2026-12-05T05:57:49.074927+00:00"
+date: "2026-12-06T05:54:42.655157+00:00"
 slug: "pt-bangun-rancang-indonesia-kita"
 nama: "PT. Bangun Rancang Indonesia Kita"
 logo_url: "/logos/spg-spb-pt-bangun-rancang-indonesia-kita-51730300.png"

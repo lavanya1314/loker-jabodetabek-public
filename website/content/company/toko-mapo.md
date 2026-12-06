@@ -1,6 +1,6 @@
 ---
 title: "Toko Mapo"
-date: "2026-12-05T05:57:49.059156+00:00"
+date: "2026-12-06T05:54:42.636544+00:00"
 slug: "toko-mapo"
 nama: "Toko Mapo"
 logo_url: "/logos/cook-asian-toko-mapo-3b7807cb.jpg"
