@@ -1,14 +1,14 @@
 ---
 title: "PT Nusapala Group"
-date: "2026-12-06T05:54:42.643733+00:00"
+date: "2026-12-07T06:05:14.451622+00:00"
 slug: "pt-nusapala-group"
 nama: "PT Nusapala Group"
-logo_url: "/logos/kepala-divisi-hr-compensation-benefit-pt-nusapala-group-106f0780.png"
+logo_url: "/logos/ar-billing-accounting-internship-jakarta-timur-pt-nusapala-group-a66ebfc5.png"
 deskripsi: ""
 deskripsi_perusahaan: ""
-website: "https://www.kitalulus.com/lowongan/detail/kepala-divisi-hr-compensation-benefit-mnum"
-lowongan_count: 2
-rata_gaji: 6600000
-rata_gaji_text: "6.6 jt /bulan"
+website: "https://www.kitalulus.com/lowongan/detail/ar-billing-accounting-internship-jakarta-timur-p1wn"
+lowongan_count: 3
+rata_gaji: 4950000
+rata_gaji_text: "5.0 jt /bulan"
 verifikasi_status: "belum_dicek"
 ---

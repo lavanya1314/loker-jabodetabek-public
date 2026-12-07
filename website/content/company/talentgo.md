@@ -1,6 +1,6 @@
 ---
 title: "TalentGo"
-date: "2026-12-06T05:54:42.656906+00:00"
+date: "2026-12-07T06:05:14.479812+00:00"
 slug: "talentgo"
 nama: "TalentGo"
 logo_url: "/logos/store-restaurant-manager-f-b-quick-service-talentgo-2124d866.png"
