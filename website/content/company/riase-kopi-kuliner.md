@@ -1,6 +1,6 @@
 ---
 title: "Riase Kopi & Kuliner"
-date: "2026-12-07T06:05:14.472727+00:00"
+date: "2026-12-08T05:59:57.363646+00:00"
 slug: "riase-kopi-kuliner"
 nama: "Riase Kopi & Kuliner"
 logo_url: "/logos/marketing-analyst-riase-kopi-kuliner-6683eac7.png"

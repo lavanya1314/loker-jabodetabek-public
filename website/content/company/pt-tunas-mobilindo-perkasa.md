@@ -1,6 +1,6 @@
 ---
 title: "Pt tunas mobilindo perkasa"
-date: "2026-12-07T06:05:14.455980+00:00"
+date: "2026-12-08T05:59:57.358315+00:00"
 slug: "pt-tunas-mobilindo-perkasa"
 nama: "Pt tunas mobilindo perkasa"
 logo_url: "/logos/daihatsu-marketing-executive-pt-tunas-mobilindo-perkasa-e728b9a8.jpg"

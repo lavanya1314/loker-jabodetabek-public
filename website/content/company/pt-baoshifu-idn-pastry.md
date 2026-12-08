@@ -1,6 +1,6 @@
 ---
 title: "PT Baoshifu Idn Pastry"
-date: "2026-12-07T06:05:14.479455+00:00"
+date: "2026-12-08T05:59:57.371157+00:00"
 slug: "pt-baoshifu-idn-pastry"
 nama: "PT Baoshifu Idn Pastry"
 logo_url: "/logos/staff-product-tester-promoter-pt-baoshifu-idn-pastry-febad904.jpg"

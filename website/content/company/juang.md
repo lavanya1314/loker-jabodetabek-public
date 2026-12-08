@@ -1,6 +1,6 @@
 ---
 title: "JUANG"
-date: "2026-12-07T06:05:14.453296+00:00"
+date: "2026-12-08T05:59:57.356474+00:00"
 slug: "juang"
 nama: "JUANG"
 logo_url: "/logos/content-strategy-manager-juang-58ffb87d.png"
