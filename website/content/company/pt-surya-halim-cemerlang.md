@@ -1,6 +1,6 @@
 ---
 title: "PT Surya Halim Cemerlang"
-date: "2026-12-08T05:59:57.368215+00:00"
+date: "2026-12-09T06:35:15.084083+00:00"
 slug: "pt-surya-halim-cemerlang"
 nama: "PT Surya Halim Cemerlang"
 logo_url: "/logos/sales-marketing-pt-surya-halim-cemerlang-7c638a05.png"

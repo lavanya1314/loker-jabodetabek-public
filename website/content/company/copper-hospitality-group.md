@@ -1,6 +1,6 @@
 ---
 title: "Copper Hospitality Group"
-date: "2026-12-08T05:59:57.355482+00:00"
+date: "2026-12-09T06:35:15.058816+00:00"
 slug: "copper-hospitality-group"
 nama: "Copper Hospitality Group"
 logo_url: "/logos/barista-bsd-copper-group-copper-hospitality-group-540c52da.jpg"
