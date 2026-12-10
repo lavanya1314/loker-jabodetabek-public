@@ -1,6 +1,6 @@
 ---
 title: "PT Kahaptex Textile"
-date: "2026-12-09T06:35:15.070465+00:00"
+date: "2026-12-10T06:43:13.853151+00:00"
 slug: "pt-kahaptex-textile"
 nama: "PT Kahaptex Textile"
 logo_url: "/logos/operator-produksi-pt-kahaptex-textile-6d6be305.png"

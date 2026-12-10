@@ -1,6 +1,6 @@
 ---
 title: "Asta Dental & Aesthetic Clinic"
-date: "2026-12-09T06:35:15.058005+00:00"
+date: "2026-12-10T06:43:13.839023+00:00"
 slug: "asta-dental-aesthetic-clinic"
 nama: "Asta Dental & Aesthetic Clinic"
 logo_url: "/logos/asisten-dokter-gigi-asta-dental-aesthetic-clinic-fcae4551.png"

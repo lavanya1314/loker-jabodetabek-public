@@ -1,6 +1,6 @@
 ---
 title: "PT Panca Prima Murya"
-date: "2026-12-09T06:35:15.065146+00:00"
+date: "2026-12-10T06:43:13.846837+00:00"
 slug: "pt-panca-prima-murya"
 nama: "PT Panca Prima Murya"
 logo_url: "/logos/general-affair-pt-panca-prima-murya-f9da71c1.png"

@@ -1,6 +1,6 @@
 ---
 title: "BRI Life Indonesia"
-date: "2026-12-09T06:35:15.058368+00:00"
+date: "2026-12-10T06:43:13.839477+00:00"
 slug: "bri-life-indonesia"
 nama: "BRI Life Indonesia"
 logo_url: "/logos/bancassurance-financial-advisor-bfa-jakarta-3-jakbar-tangerang-banten--181d8487.png"
