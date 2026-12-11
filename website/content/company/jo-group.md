@@ -1,6 +1,6 @@
 ---
 title: "JO Group"
-date: "2026-12-10T06:43:13.855458+00:00"
+date: "2026-12-11T06:33:38.652564+00:00"
 slug: "jo-group"
 nama: "JO Group"
 logo_url: "/logos/promotor-xl-bogor-jo-group-ec57c9f8.png"

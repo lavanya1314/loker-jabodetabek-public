@@ -1,6 +1,6 @@
 ---
 title: "Jiwo Wellness & Reflexology"
-date: "2026-12-10T06:43:13.865376+00:00"
+date: "2026-12-11T06:33:38.663331+00:00"
 slug: "jiwo-wellness-reflexology"
 nama: "Jiwo Wellness & Reflexology"
 logo_url: "/logos/terapis-pijat-non-pengalaman-freshgraduate-jiwo-wellness-reflexology-05b39f7c.png"

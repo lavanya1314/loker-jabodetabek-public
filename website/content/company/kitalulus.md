@@ -1,6 +1,6 @@
 ---
 title: "KitaLulus"
-date: "2026-12-10T06:43:13.841337+00:00"
+date: "2026-12-11T06:33:38.638721+00:00"
 slug: "kitalulus"
 nama: "KitaLulus"
 logo_url: "/logos/business-development-renewal-intern-jakarta-kitalulus-791bb1e7.png"

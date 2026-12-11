@@ -1,6 +1,6 @@
 ---
 title: "CV Boga Nusantara Perkasa"
-date: "2026-12-10T06:43:13.858958+00:00"
+date: "2026-12-11T06:33:38.656690+00:00"
 slug: "cv-boga-nusantara-perkasa"
 nama: "CV Boga Nusantara Perkasa"
 logo_url: "/logos/sales-promotion-girl-boy-cv-boga-nusantara-perkasa-88b56c11.png"
