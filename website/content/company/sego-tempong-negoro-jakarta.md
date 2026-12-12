@@ -1,6 +1,6 @@
 ---
 title: "Sego Tempong Negoro Jakarta"
-date: "2026-12-11T06:33:38.647817+00:00"
+date: "2026-12-12T06:23:50.118639+00:00"
 slug: "sego-tempong-negoro-jakarta"
 nama: "Sego Tempong Negoro Jakarta"
 logo_url: "/logos/leader-kasir-waiters-kitchen-sego-tempong-negoro-jakarta-90ea99d6.png"

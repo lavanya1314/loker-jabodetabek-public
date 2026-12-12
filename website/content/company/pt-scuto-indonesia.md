@@ -1,6 +1,6 @@
 ---
 title: "PT Scuto Indonesia"
-date: "2026-12-11T06:33:38.653566+00:00"
+date: "2026-12-12T06:23:50.123541+00:00"
 slug: "pt-scuto-indonesia"
 nama: "PT Scuto Indonesia"
 logo_url: "/logos/sales-advisor-jabodetabek-serang-sukabumi-pt-scuto-indonesia-b426dbe4.jpg"

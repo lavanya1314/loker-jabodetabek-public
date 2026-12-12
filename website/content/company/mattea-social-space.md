@@ -1,6 +1,6 @@
 ---
 title: "Mattea Social Space"
-date: "2026-12-11T06:33:38.650787+00:00"
+date: "2026-12-12T06:23:50.121210+00:00"
 slug: "mattea-social-space"
 nama: "Mattea Social Space"
 logo_url: "/logos/parttime-barista-mattea-social-space-065fd895.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "PT Bank Mega Tbk"
-date: "2026-12-11T06:33:38.653357+00:00"
+date: "2026-12-12T06:23:50.123357+00:00"
 slug: "pt-bank-mega-tbk"
 nama: "PT Bank Mega Tbk"
 logo_url: "/logos/retail-funding-training-program-jabodetabek-pt-bank-mega-tbk-f678391b.png"

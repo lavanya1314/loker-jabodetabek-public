@@ -1,6 +1,6 @@
 ---
 title: "Jianbing Heroes"
-date: "2026-12-11T06:33:38.659649+00:00"
+date: "2026-12-12T06:23:50.129357+00:00"
 slug: "jianbing-heroes"
 nama: "Jianbing Heroes"
 logo_url: "/logos/staf-dapur-jianbing-heroes-11b21a6c.jpg"

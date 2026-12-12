@@ -1,6 +1,6 @@
 ---
 title: "KANTIN SI GAJAH"
-date: "2026-12-11T06:33:38.660350+00:00"
+date: "2026-12-12T06:23:50.130049+00:00"
 slug: "kantin-si-gajah"
 nama: "KANTIN SI GAJAH"
 logo_url: "/logos/staff-kantin-si-gajah-kantin-si-gajah-b81876db.png"

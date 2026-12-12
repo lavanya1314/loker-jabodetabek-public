@@ -1,6 +1,6 @@
 ---
 title: "Staffinc Recruitment Partner - Annisa H"
-date: "2026-12-11T06:33:38.657835+00:00"
+date: "2026-12-12T06:23:50.127737+00:00"
 slug: "staffinc-recruitment-partner-annisa-h"
 nama: "Staffinc Recruitment Partner - Annisa H"
 logo_url: "/logos/sales-relationship-officer-staffinc-recruitment-partner-annisa-h-1c89520c.png"
