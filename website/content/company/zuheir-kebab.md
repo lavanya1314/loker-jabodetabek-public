@@ -1,6 +1,6 @@
 ---
 title: "Zuheir Kebab"
-date: "2026-12-12T06:23:50.121788+00:00"
+date: "2026-12-13T06:59:58.499416+00:00"
 slug: "zuheir-kebab"
 nama: "Zuheir Kebab"
 logo_url: "/logos/penjaga-stand-kebab-zuheir-kebab-53d5ca08.jpg"

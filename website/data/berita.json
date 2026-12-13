@@ -1,6 +1,38 @@
 {
-  "dihasilkan": "2026-12-12T13:20:15.082033+07:00",
+  "dihasilkan": "2026-12-13T13:56:45.191796+07:00",
   "beranda": [
+    {
+      "judul": "BPBD Ungkap 206 RW di Jakarta Rawan Banjir Kiriman",
+      "url": "https://www.cnnindonesia.com/nasional/20261213131846-20-1438274/206-rw-di-jakarta-rawan-banjir-mayoritas-di-jaktim-dan-jaksel",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-13T13:45:02+07:00",
+      "label": "DARURAT",
+      "ringkas": "Pemerintah DKI Jakarta identifikasi 206 RW rawan banjir. BPBD siapkan pengungsian dan koordinasi dengan BMKG untuk antisipasi banjir kiriman."
+    },
+    {
+      "judul": "Wanita yang Viral Pingsan di Bandara Soetta Dinyatakan Meninggal",
+      "url": "https://www.cnnindonesia.com/nasional/20261212170959-20-1438106/wanita-yang-viral-pingsan-di-bandara-soetta-dinyatakan-meninggal",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-12T17:23:24+07:00",
+      "label": "DARURAT",
+      "ringkas": "Seorang wanita pingsan di Bandara Soekarno-Hatta (Soetta) yang videonya viral di media sosial dinyatakan meninggal dunia."
+    },
+    {
+      "judul": "Kronologi Novita Remaja 14 Tahun Kabur dari Penyanderaan KKB di Papua",
+      "url": "https://www.cnnindonesia.com/nasional/20261212190656-12-1438140/kronologi-novita-remaja-14-tahun-kabur-dari-penyanderaan-kkb-di-papua",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-12T20:20:25+07:00",
+      "label": "DARURAT",
+      "ringkas": "Setelah diculik pada 17 Agustus lalu, dan disandera berpindah-pindah di dalam hutan, Novita (14) berhasil kabur dan dievakuasi aparat untuk diselamatkan."
+    },
+    {
+      "judul": "Kantor Desa di Cisarua Bogor Kebakaran, Dokumen Ludes Dilalap Api",
+      "url": "https://www.cnnindonesia.com/nasional/20261212171124-20-1438107/kantor-desa-di-cisarua-bogor-kebakaran-dokumen-ludes-dilalap-api",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-12T17:17:19+07:00",
+      "label": "DARURAT",
+      "ringkas": "Kantor Desa Cisarua di Bogor terbakar dini hari tadi. Semua dokumen dan inventaris hangus, namun tidak ada korban jiwa."
+    },
     {
       "judul": "Pemerintah Pastikan Kebutuhan Warga Terdampak Banjir Aceh Terpenuhi",
       "url": "https://www.cnnindonesia.com/nasional/20261211210015-20-1437936/pemerintah-pastikan-kebutuhan-warga-terdampak-banjir-aceh-terpenuhi",
@@ -8,6 +40,16 @@
       "waktu": "2026-12-12T03:00:44+07:00",
       "label": "DARURAT",
       "ringkas": "Pemerintah Aceh tangani dampak banjir dan longsor dengan kunjungan BNPB. Fokus pada pemenuhan kebutuhan warga."
+    }
+  ],
+  "sidebar": [
+    {
+      "judul": "PT TPL Dihukum Bayar Rp3,89 Triliun Lebih atas Bencana Sumatra",
+      "url": "https://www.cnnindonesia.com/nasional/20261212121813-12-1438024/pt-tpl-dihukum-bayar-rp389-triliun-lebih-atas-bencana-sumatra",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-12T13:31:49+07:00",
+      "label": "DARURAT",
+      "ringkas": "PT TPL untuk dihukum membayar ganti rugi Rp3,89 triliun atas kerusakan lingkungan yang menyebabkan banjir di Sumatra. Pemulihan ekosistem juga diwajibkan."
     },
     {
       "judul": "Ibu dan Anak Tewas Usai Motor Gagal Salip Truk di Bekasi",
@@ -16,48 +58,6 @@
       "waktu": "2026-12-12T03:30:01+07:00",
       "label": "DARURAT",
       "ringkas": "Seorang ibu dan anaknya meninggal setelah kecelakaan motor di Cikarang. Mereka jatuh dan terlindas truk saat mencoba menyalip."
-    },
-    {
-      "judul": "Banjir Aceh Berulang, Pemerintah Cari Solusi Permanen dari Hulu",
-      "url": "https://www.cnnindonesia.com/nasional/20261211202326-20-1437900/banjir-aceh-berulang-pemerintah-cari-solusi-permanen-dari-hulu",
-      "sumber": "CNN Indonesia",
-      "waktu": "2026-12-12T01:30:21+07:00",
-      "label": "DARURAT",
-      "ringkas": "Pemerintah Aceh dorong solusi permanen atasi banjir dengan identifikasi akar masalah di hulu."
-    },
-    {
-      "judul": "1.178 Warga Parung Panjang Bogor Terdampak Banjir",
-      "url": "https://www.cnnindonesia.com/nasional/20261211220202-20-1437948/1178-warga-parung-panjang-bogor-terdampak-banjir",
-      "sumber": "CNN Indonesia",
-      "waktu": "2026-12-11T22:16:06+07:00",
-      "label": "DARURAT",
-      "ringkas": "Banjir melanda Parung Panjang, Bogor, merendam 300 rumah dan berdampak pada 1.178 jiwa. Ketinggian air mencapai 70 cm, namun mulai surut."
-    },
-    {
-      "judul": "Banjir Rendam Puluhan Rumah di Tigaraksa Tangerang Capai 2 Meter",
-      "url": "https://www.cnnindonesia.com/nasional/20261211215021-20-1437946/banjir-rendam-puluhan-rumah-di-tigaraksa-tangerang-capai-2-meter",
-      "sumber": "CNN Indonesia",
-      "waktu": "2026-12-11T22:07:08+07:00",
-      "label": "DARURAT",
-      "ringkas": "Banjir merendam 42 rumah di Kampung Kadu Agung, Tangerang, akibat luapan Sungai Cimanceuri. Warga butuh bantuan pokok dan solusi jangka panjang."
-    }
-  ],
-  "sidebar": [
-    {
-      "judul": "450 Rumah di Pagedangan Tangerang Terendam Banjir, Warga Mengungsi",
-      "url": "https://www.cnnindonesia.com/nasional/20261211141437-20-1437696/450-rumah-di-pagedangan-tangerang-terendam-banjir-warga-mengungsi",
-      "sumber": "CNN Indonesia",
-      "waktu": "2026-12-11T14:28:55+07:00",
-      "label": "DARURAT",
-      "ringkas": "Banjir merendam 450 rumah di Desa Karang Tengah, Tangerang, akibat luapan Kali Cimanceri. Warga butuh bantuan makanan dan obat-obatan."
-    },
-    {
-      "judul": "Badai cedera hantui Persebaya",
-      "url": "https://www.antaranews.com/berita/5916867/badai-cedera-hantui-persebaya",
-      "sumber": "Antara Terkini",
-      "waktu": "2026-12-12T12:34:27+07:00",
-      "label": "DARURAT",
-      "ringkas": "Persebaya dihantui cedera pemain penting menjelang pertandingan Super League menghadapi Borneo FC esok Minggu di ..."
     }
   ]
 }
