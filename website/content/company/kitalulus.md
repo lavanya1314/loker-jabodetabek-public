@@ -1,13 +1,13 @@
 ---
 title: "KitaLulus"
-date: "2026-12-13T06:59:58.489498+00:00"
+date: "2026-12-14T21:59:01.400202+00:00"
 slug: "kitalulus"
 nama: "KitaLulus"
 logo_url: "/logos/business-development-renewal-intern-jakarta-kitalulus-791bb1e7.png"
 deskripsi: ""
 deskripsi_perusahaan: ""
 website: "https://www.kitalulus.com/lowongan/detail/business-development-renewal-intern-jakarta-cy3v"
-lowongan_count: 2
+lowongan_count: 4
 rata_gaji: 2000000
 rata_gaji_text: "2.0 jt /bulan"
 verifikasi_status: "belum_dicek"

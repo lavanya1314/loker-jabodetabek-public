@@ -1,6 +1,6 @@
 ---
 title: "PT SATELIT KOMUNIKA NUSANTARA (UNISTAR CELLULAR)"
-date: "2026-12-13T06:59:58.506072+00:00"
+date: "2026-12-14T21:59:01.417845+00:00"
 slug: "pt-satelit-komunika-nusantara-unistar-cellular"
 nama: "PT SATELIT KOMUNIKA NUSANTARA (UNISTAR CELLULAR)"
 logo_url: "/logos/staff-gudang-pt-satelit-komunika-nusantara-unistar-cellular-9ede0eb3.png"

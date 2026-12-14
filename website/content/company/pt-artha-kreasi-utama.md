@@ -1,6 +1,6 @@
 ---
 title: "PT Artha Kreasi Utama"
-date: "2026-12-13T06:59:58.504529+00:00"
+date: "2026-12-14T21:59:01.416243+00:00"
 slug: "pt-artha-kreasi-utama"
 nama: "PT Artha Kreasi Utama"
 logo_url: "/logos/sales-wifi-depok-bogor-pt-artha-kreasi-utama-2a2dabf4.png"

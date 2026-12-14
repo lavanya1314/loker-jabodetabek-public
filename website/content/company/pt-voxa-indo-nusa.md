@@ -1,6 +1,6 @@
 ---
 title: "PT VOXA INDO NUSA"
-date: "2026-12-13T06:59:58.507620+00:00"
+date: "2026-12-14T21:59:01.419620+00:00"
 slug: "pt-voxa-indo-nusa"
 nama: "PT VOXA INDO NUSA"
 logo_url: "/logos/supir-pribadi-pt-voxa-indo-nusa-49362071.jpg"

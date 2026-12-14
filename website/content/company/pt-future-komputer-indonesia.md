@@ -1,6 +1,6 @@
 ---
 title: "PT Future Komputer Indonesia"
-date: "2026-12-13T06:59:58.502584+00:00"
+date: "2026-12-14T21:59:01.414322+00:00"
 slug: "pt-future-komputer-indonesia"
 nama: "PT Future Komputer Indonesia"
 logo_url: "/logos/sales-manager-pt-future-komputer-indonesia-e825bebb.png"

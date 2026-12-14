@@ -1,6 +1,6 @@
 ---
 title: "PT Artha (Akuada Store)"
-date: "2026-12-13T06:59:58.491825+00:00"
+date: "2026-12-14T21:59:01.402702+00:00"
 slug: "pt-artha-akuada-store"
 nama: "PT Artha (Akuada Store)"
 logo_url: "/logos/daily-worker-packing-pt-artha-akuada-store-abc0a679.png"

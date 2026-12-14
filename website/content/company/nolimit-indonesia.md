@@ -1,6 +1,6 @@
 ---
 title: "Nolimit Indonesia"
-date: "2026-12-13T06:59:58.489167+00:00"
+date: "2026-12-14T21:59:01.399863+00:00"
 slug: "nolimit-indonesia"
 nama: "Nolimit Indonesia"
 logo_url: "/logos/business-development-nolimit-indonesia-6c4cf268.webp"

@@ -1,6 +1,6 @@
 ---
 title: "Kredivo"
-date: "2026-12-13T06:59:58.503780+00:00"
+date: "2026-12-14T21:59:01.415580+00:00"
 slug: "kredivo"
 nama: "Kredivo"
 logo_url: "/logos/sales-promotor-kredivo-jakarta-pusat-kredivo-c56eb983.png"

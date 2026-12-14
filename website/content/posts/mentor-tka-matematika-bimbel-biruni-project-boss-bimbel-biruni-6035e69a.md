@@ -1,0 +1,30 @@
+---
+title: "Mentor TKA & Matematika Bimbel Biruni (Project BOSS)"
+date: "2026-12-15T04:54:36.418168+07:00"
+tanggal_lowongan: "2026-12-14"
+slug: "mentor-tka-matematika-bimbel-biruni-project-boss-bimbel-biruni-6035e69a"
+description: "Project Description Bimbel Biruni mengadakan project kerja sama dengan sebuah sekolah Islam untuk melakukan pendampingan persiapan TKA dan peningkatan kemampuan Matematika. KBM akan dijadwalkan di luar KBM reguler sekolah Project ini berlangsung pada : Kelas TKA (bulan Januari - April 2027) & Kelas Matematika (bulan Januari - Juni 2027). Job Description Mentor TKA (Literasi & Numerasi) Mendampingi persiapan TKA (Literasi & Numerasi) kelas 4 - 5. Mengajar materi TKA (Literasi & Numerasi) kelas 4 - 5. Membuat soal yang akan dijadikan bahan mengajar. Menulis laporan harian. Meningkatkan pemahaman/prestasi peserta. Mentor Kelas Matematika Mengajar kelas khusus penguatan Matematika. Membuat soal yang akan dijadikan bahan mengajar. Membuat soal quiz/post test. Menilai hasil quiz/post test. Menulis laporan harian. Meningkatkan pemahaman/prestasi peserta. Kualifikasi Laki-laki/Perempuan, usia 25 - 35 tahun & Beragama Islam. Pendidikan min. Sarjana (S1) yang relevan. Lulusan PTN dengan IPK di atas 3.5. Pengalaman min. 3 tahun dalam mengajar, mentoring, tutoring, atau membimbing siswa SD (kelas 4 - 5). Sangat menguasai materi TKA dan Matematika Dasar. Menyampaikan penjelasan secara jelas, efektif, antusias, dan komunikatif selama sesi pembelajaran berlangsung. Mampu mendampingi siswa kelas 4 - 5 SD dengan sabar dan menyenangkan. Berorientasi pada hasil (peningkatan pemahaman/prestasi siswa). Menguasai Microsoft Office dan Google Spreadsheets. Memiliki kemampuan komunikasi yang ramah, santun, sabar, dan antusias. Berkomitmet hingga project selesai. Fee : Rp. 120.000 - Rp. 150.000/sesi (60menit)."
+unik_hash: "6035e69a3ba13e02f579e92ddef3b869a4259761e8e40a01c4990414aca68a15"
+kategori: "D1-S3"
+perusahaan: "Bimbel Biruni"
+lokasi: "Kota Tangerang, Banten"
+gaji: ""
+kredensial: "D1-S3"
+url_sumber: "https://www.kitalulus.com/lowongan/detail/freelance-project-mentor-tka-matematika-bimbel-wcfn"
+logo_url: "/logos/mentor-tka-matematika-bimbel-biruni-project-boss-bimbel-biruni-6035e69a.png"
+ilustrasi_url: ""
+lamar_url: "https://www.kitalulus.com/lowongan/detail/freelance-project-mentor-tka-matematika-bimbel-wcfn"
+telegram_sent: false
+terverifikasi: true
+urgent: false
+bumn: false
+views: 1292
+tugas: ["Mentor TKA (Literasi & Numerasi)", "Mendampingi persiapan TKA (Literasi & Numerasi) kelas 4 - 5.", "Mengajar materi TKA (Literasi & Numerasi) kelas 4 - 5.", "Membuat soal yang akan dijadikan bahan mengajar.", "Menulis laporan harian.", "Meningkatkan pemahaman/prestasi peserta.", "Mentor Kelas Matematika", "Mengajar kelas khusus penguatan Matematika.", "Membuat soal yang akan dijadikan bahan mengajar.", "Membuat soal quiz/post test.", "Menilai hasil quiz/post test.", "Menulis laporan harian.", "Meningkatkan pemahaman/prestasi peserta."]
+kualifikasi: ["Laki-laki/Perempuan, usia 25 - 35 tahun & Beragama Islam.", "Pendidikan min. Sarjana (S1) yang relevan.", "Lulusan PTN dengan IPK di atas 3.5.", "Pengalaman min. 3 tahun dalam mengajar, mentoring, tutoring, atau membimbing siswa SD (kelas 4 - 5).", "Sangat menguasai materi TKA dan Matematika Dasar.", "Menyampaikan penjelasan secara jelas, efektif, antusias, dan komunikatif selama sesi pembelajaran berlangsung. Mampu mendampingi siswa kelas 4 - 5 SD dengan sabar dan menyenangkan.", "Berorientasi pada hasil (peningkatan pemahaman/prestasi siswa).", "Menguasai Microsoft Office dan Google Spreadsheets.", "Memiliki kemampuan komunikasi yang ramah, santun, sabar, dan antusias.", "Berkomitmet hingga project selesai.", "Fee : Rp. 120.000 - Rp. 150.000/sesi (60menit)."]
+benefit: []
+skills: []
+bidang: ""
+tipe_pekerjaan: "Kontrak"
+deskripsi_perusahaan: ""
+---
+<p><strong>Project Description</strong></p><p>Bimbel Biruni mengadakan project kerja sama dengan sebuah sekolah Islam untuk melakukan pendampingan persiapan TKA dan peningkatan kemampuan Matematika. KBM akan dijadwalkan di luar KBM reguler sekolah Project ini berlangsung pada : Kelas TKA (bulan Januari - April 2027) &amp; Kelas Matematika (bulan Januari - Juni 2027).</p><p></p><p><strong>Job Description</strong></p><ol><li><p><strong>Mentor TKA (Literasi &amp; Numerasi)</strong></p></li></ol><ul><li><p>Mendampingi persiapan TKA (Literasi &amp; Numerasi) kelas 4 - 5.</p></li><li><p>Mengajar materi TKA (Literasi &amp; Numerasi) kelas 4 - 5.</p></li><li><p>Membuat soal yang akan dijadikan bahan mengajar.</p></li><li><p>Menulis laporan harian.</p></li><li><p>Meningkatkan pemahaman/prestasi peserta.</p></li></ul><ol><li><p><strong>Mentor Kelas Matematika</strong></p></li></ol><ul><li><p>Mengajar kelas khusus penguatan Matematika.</p></li><li><p>Membuat soal yang akan dijadikan bahan mengajar.</p></li><li><p>Membuat soal quiz/post test.</p></li><li><p>Menilai hasil quiz/post test.</p></li><li><p>Menulis laporan harian.</p></li><li><p>Meningkatkan pemahaman/prestasi peserta.</p><p></p></li></ul><p><strong> Kualifikasi</strong></p><ul><li><p>Laki-laki/Perempuan, usia 25 - 35 tahun &amp; Beragama Islam.</p></li><li><p>Pendidikan min. Sarjana (S1) yang relevan.</p></li><li><p>Lulusan PTN dengan IPK di atas 3.5.</p></li><li><p>Pengalaman min. 3 tahun dalam mengajar, mentoring, tutoring, atau membimbing siswa SD (kelas 4 - 5).</p></li><li><p>Sangat menguasai materi TKA dan Matematika Dasar.</p></li><li><p>Menyampaikan penjelasan secara jelas, efektif, antusias, dan komunikatif selama sesi pembelajaran berlangsung.</p><p>Mampu mendampingi siswa kelas 4 - 5 SD dengan sabar dan menyenangkan.</p></li><li><p>Berorientasi pada hasil (peningkatan pemahaman/prestasi siswa).</p></li><li><p>Menguasai Microsoft Office dan Google Spreadsheets.</p></li><li><p>Memiliki kemampuan komunikasi yang ramah, santun, sabar, dan antusias.</p></li><li><p>Berkomitmet hingga project selesai.</p></li><li><p>Fee : Rp. 120.000 - Rp. 150.000/sesi (60menit).</p></li></ul><p></p>

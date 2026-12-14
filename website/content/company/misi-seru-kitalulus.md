@@ -1,6 +1,6 @@
 ---
 title: "Misi Seru - KitaLulus"
-date: "2026-12-13T06:59:58.493674+00:00"
+date: "2026-12-14T21:59:01.404932+00:00"
 slug: "misi-seru-kitalulus"
 nama: "Misi Seru - KitaLulus"
 logo_url: "/logos/gabung-freelance-online-admin-wfh-dapat-uang-jajan-tanpa-ktp-10-000-60-681edf9b.webp"
