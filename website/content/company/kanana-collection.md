@@ -1,6 +1,6 @@
 ---
 title: "KANANA COLLECTION"
-date: "2026-12-16T00:57:09.338090+00:00"
+date: "2026-12-16T15:59:31.394716+00:00"
 slug: "kanana-collection"
 nama: "KANANA COLLECTION"
 logo_url: "/logos/host-live-kanana-collection-0ddb3d68.png"

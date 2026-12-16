@@ -1,6 +1,6 @@
 ---
 title: "RREX International Logistik"
-date: "2026-12-16T00:57:09.336487+00:00"
+date: "2026-12-16T15:59:31.393356+00:00"
 slug: "rrex-international-logistik"
 nama: "RREX International Logistik"
 logo_url: "/logos/general-manager-rrex-international-logistik-71d18046.png"

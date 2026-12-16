@@ -1,6 +1,6 @@
 ---
 title: "PT Varnion Technology Semesta"
-date: "2026-12-16T00:57:09.316730+00:00"
+date: "2026-12-16T15:59:31.375757+00:00"
 slug: "pt-varnion-technology-semesta"
 nama: "PT Varnion Technology Semesta"
 logo_url: "/logos/account-executive-b2b-jakarta-pt-varnion-technology-semesta-fb3005c8.jpg"

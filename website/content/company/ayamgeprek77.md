@@ -1,6 +1,6 @@
 ---
 title: "AYAMGEPREK77"
-date: "2026-12-16T00:57:09.323778+00:00"
+date: "2026-12-16T15:59:31.382520+00:00"
 slug: "ayamgeprek77"
 nama: "AYAMGEPREK77"
 logo_url: "/logos/asisten-hr-ayamgeprek77-b788d31a.jpg"

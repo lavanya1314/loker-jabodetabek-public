@@ -1,6 +1,6 @@
 ---
 title: "PT Semesta"
-date: "2026-12-16T00:57:09.320260+00:00"
+date: "2026-12-16T15:59:31.379371+00:00"
 slug: "pt-semesta"
 nama: "PT Semesta"
 logo_url: "/logos/admin-e-commerce-duri-kosambi-cengkareng-pt-semesta-07297377.jpg"

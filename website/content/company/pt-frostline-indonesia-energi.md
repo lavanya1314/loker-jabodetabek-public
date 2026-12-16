@@ -1,6 +1,6 @@
 ---
 title: "PT Frostline Indonesia Energi"
-date: "2026-12-16T00:57:09.356687+00:00"
+date: "2026-12-16T15:59:31.420248+00:00"
 slug: "pt-frostline-indonesia-energi"
 nama: "PT Frostline Indonesia Energi"
 logo_url: "/logos/sales-project-hvac-pt-frostline-indonesia-energi-d9713f1a.jpg"
