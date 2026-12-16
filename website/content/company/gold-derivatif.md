@@ -1,6 +1,6 @@
 ---
 title: "GOLD DERIVATIF"
-date: "2026-12-14T21:59:01.405740+00:00"
+date: "2026-12-16T00:57:09.337768+00:00"
 slug: "gold-derivatif"
 nama: "GOLD DERIVATIF"
 logo_url: "/logos/host-live-edukasi-gold-derivatif-33a3cbeb.png"

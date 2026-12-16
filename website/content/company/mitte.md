@@ -1,6 +1,6 @@
 ---
 title: "Mitte"
-date: "2026-12-14T21:59:01.418992+00:00"
+date: "2026-12-16T00:57:09.364221+00:00"
 slug: "mitte"
 nama: "Mitte"
 logo_url: "/logos/storekeeper-mitte-abc1c906.jpg"

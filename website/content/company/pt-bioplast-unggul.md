@@ -1,6 +1,6 @@
 ---
 title: "Pt. Bioplast Unggul"
-date: "2026-12-14T21:59:01.419490+00:00"
+date: "2026-12-16T00:57:09.365234+00:00"
 slug: "pt-bioplast-unggul"
 nama: "Pt. Bioplast Unggul"
 logo_url: "/logos/supir-pribadi-pt-bioplast-unggul-6a7ee048.png"

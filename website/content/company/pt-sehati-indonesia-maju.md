@@ -1,6 +1,6 @@
 ---
 title: "PT. Sehati Indonesia Maju"
-date: "2026-12-14T21:59:01.399176+00:00"
+date: "2026-12-16T00:57:09.325029+00:00"
 slug: "pt-sehati-indonesia-maju"
 nama: "PT. Sehati Indonesia Maju"
 logo_url: "/logos/barista-foh-hati-coffee-and-kitchen-pt-sehati-indonesia-maju-5d897362.jpg"

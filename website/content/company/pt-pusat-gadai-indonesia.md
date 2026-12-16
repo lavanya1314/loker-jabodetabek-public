@@ -1,6 +1,6 @@
 ---
 title: "PT Pusat Gadai Indonesia"
-date: "2026-12-14T21:59:01.408638+00:00"
+date: "2026-12-16T00:57:09.343806+00:00"
 slug: "pt-pusat-gadai-indonesia"
 nama: "PT Pusat Gadai Indonesia"
 logo_url: "/logos/manager-housekeeping-pt-pusat-gadai-indonesia-6923edae.png"

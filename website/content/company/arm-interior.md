@@ -1,6 +1,6 @@
 ---
 title: "ARM Interior"
-date: "2026-12-14T21:59:01.397728+00:00"
+date: "2026-12-16T00:57:09.322202+00:00"
 slug: "arm-interior"
 nama: "ARM Interior"
 logo_url: "/logos/admin-purchasing-arm-interior-286c8f4a.png"

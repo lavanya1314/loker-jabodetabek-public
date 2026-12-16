@@ -1,6 +1,6 @@
 ---
 title: "PT INTER BUANA MANDIRI"
-date: "2026-12-14T21:59:01.396907+00:00"
+date: "2026-12-16T00:57:09.320587+00:00"
 slug: "pt-inter-buana-mandiri"
 nama: "PT INTER BUANA MANDIRI"
 logo_url: "/logos/admin-finance-ar-pt-inter-buana-mandiri-672ce5b0.jpg"

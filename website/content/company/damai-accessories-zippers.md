@@ -1,6 +1,6 @@
 ---
 title: "Damai accessories & zippers"
-date: "2026-12-14T21:59:01.397090+00:00"
+date: "2026-12-16T00:57:09.320875+00:00"
 slug: "damai-accessories-zippers"
 nama: "Damai accessories & zippers"
 logo_url: "/logos/admin-finance-damai-accessories-zippers-83232d03.png"
