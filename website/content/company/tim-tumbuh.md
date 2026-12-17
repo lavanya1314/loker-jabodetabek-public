@@ -1,6 +1,6 @@
 ---
 title: "Tim Tumbuh"
-date: "2026-12-16T15:59:31.408221+00:00"
+date: "2026-12-17T11:27:27.853218+00:00"
 slug: "tim-tumbuh"
 nama: "Tim Tumbuh"
 logo_url: "/logos/recruiter-intern-tim-tumbuh-f6e2be4f.png"

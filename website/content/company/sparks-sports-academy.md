@@ -1,6 +1,6 @@
 ---
 title: "Sparks Sports Academy"
-date: "2026-12-16T15:59:31.410249+00:00"
+date: "2026-12-17T11:27:27.854491+00:00"
 slug: "sparks-sports-academy"
 nama: "Sparks Sports Academy"
 logo_url: "/logos/sales-canvassing-sparks-education-jabodetabek-sparks-sports-academy-c41205be.png"

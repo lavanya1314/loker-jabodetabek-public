@@ -1,6 +1,6 @@
 ---
 title: "PT. Good Baby Indonesia"
-date: "2026-12-16T15:59:31.427435+00:00"
+date: "2026-12-17T11:27:27.860534+00:00"
 slug: "pt-good-baby-indonesia"
 nama: "PT. Good Baby Indonesia"
 logo_url: "/logos/staff-stok-opname-daily-worker-pt-good-baby-indonesia-45dee27e.png"

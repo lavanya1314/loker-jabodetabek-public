@@ -1,6 +1,6 @@
 ---
 title: "UENA Food"
-date: "2026-12-16T15:59:31.387671+00:00"
+date: "2026-12-17T11:27:27.839645+00:00"
 slug: "uena-food"
 nama: "UENA Food"
 logo_url: "/logos/crew-kitchen-depok-uena-food-5f6dc1d9.png"
