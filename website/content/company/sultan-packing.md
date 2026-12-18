@@ -1,6 +1,6 @@
 ---
 title: "Sultan Packing"
-date: "2026-12-17T11:27:27.833204+00:00"
+date: "2026-12-18T10:58:24.674928+00:00"
 slug: "sultan-packing"
 nama: "Sultan Packing"
 logo_url: "/logos/accounting-stock-controller-daerah-jakarta-sultan-packing-04f03537.png"

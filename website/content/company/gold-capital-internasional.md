@@ -1,6 +1,6 @@
 ---
 title: "Gold Capital Internasional"
-date: "2026-12-17T11:27:27.850119+00:00"
+date: "2026-12-18T10:58:24.775503+00:00"
 slug: "gold-capital-internasional"
 nama: "Gold Capital Internasional"
 logo_url: "/logos/office-boy-girl-gold-capital-internasional-f4d01fca.png"

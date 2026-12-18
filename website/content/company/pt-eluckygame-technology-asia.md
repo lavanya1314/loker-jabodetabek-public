@@ -1,6 +1,6 @@
 ---
 title: "PT. ELUCKYGAME TECHNOLOGY ASIA"
-date: "2026-12-17T11:27:27.858579+00:00"
+date: "2026-12-18T10:58:24.784244+00:00"
 slug: "pt-eluckygame-technology-asia"
 nama: "PT. ELUCKYGAME TECHNOLOGY ASIA"
 logo_url: "/logos/social-media-specialist-pt-eluckygame-technology-asia-b452ac41.png"

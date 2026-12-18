@@ -1,6 +1,6 @@
 ---
 title: "Amartha"
-date: "2026-12-17T11:27:27.862259+00:00"
+date: "2026-12-18T10:58:24.788204+00:00"
 slug: "amartha"
 nama: "Amartha"
 logo_url: "/logos/team-leader-account-officer-cabang-bogor-amartha-115f4d14.png"
