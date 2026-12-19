@@ -1,6 +1,6 @@
 ---
 title: "Yufuku Home Massage"
-date: "2026-12-18T10:58:24.775881+00:00"
+date: "2026-12-19T10:29:29.074461+00:00"
 slug: "yufuku-home-massage"
 nama: "Yufuku Home Massage"
 logo_url: "/logos/office-boy-yufuku-home-massage-482abf2d.jpg"

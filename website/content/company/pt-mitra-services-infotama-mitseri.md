@@ -1,6 +1,6 @@
 ---
 title: "PT Mitra Services Infotama (Mitseri)"
-date: "2026-12-18T10:58:24.778018+00:00"
+date: "2026-12-19T10:29:29.079012+00:00"
 slug: "pt-mitra-services-infotama-mitseri"
 nama: "PT Mitra Services Infotama (Mitseri)"
 logo_url: "/logos/project-coordinator-pt-mitra-services-infotama-mitseri-801ebdde.jpg"

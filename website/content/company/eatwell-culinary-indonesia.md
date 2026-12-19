@@ -1,6 +1,6 @@
 ---
 title: "Eatwell Culinary Indonesia"
-date: "2026-12-18T10:58:24.783895+00:00"
+date: "2026-12-19T10:29:29.090834+00:00"
 slug: "eatwell-culinary-indonesia"
 nama: "Eatwell Culinary Indonesia"
 logo_url: "/logos/service-kitchen-jakarta-eatwell-culinary-indonesia-b50e0362.png"

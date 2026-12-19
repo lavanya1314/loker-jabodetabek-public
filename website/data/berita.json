@@ -1,37 +1,55 @@
 {
-  "dihasilkan": "2026-12-18T17:55:19.990641+07:00",
+  "dihasilkan": "2026-12-19T17:26:51.705739+07:00",
   "beranda": [
     {
-      "judul": "Banjir Menerjang Sumbar: 579 Dievakuasi, 1 Orang Meninggal",
-      "url": "https://www.cnnindonesia.com/nasional/20261218083220-20-1440291/banjir-menerjang-sumbar-579-dievakuasi-1-orang-meninggal",
+      "judul": "Longsor Seret 3 Mobil ke Jurang di Kulon Progo, 2 Orang Tewas",
+      "url": "https://www.cnnindonesia.com/nasional/20261219121421-20-1440817/longsor-seret-3-mobil-ke-jurang-di-kulon-progo-2-orang-tewas",
       "sumber": "CNN Indonesia",
-      "waktu": "2026-12-18T08:55:19+07:00",
+      "waktu": "2026-12-19T12:30:56+07:00",
       "label": "DARURAT",
-      "ringkas": "Hujan yang terjadi pada 17 Desember menyebabkan banjir di sejumlah kota dan kabupaten di Provinsi Sumatera Barat. Banjir ini membuat ratusan orang dievakuasi."
+      "ringkas": "Dua orang meninggal akibat longsor yang menyeret tiga mobil ke jurang di Kulon Progo. Hujan deras picu bencana, evakuasi melibatkan berbagai pihak."
     },
     {
-      "judul": "BNPB: Satu korban banjir di Pesisir Selatan dievakuasi meninggal",
-      "url": "https://www.antaranews.com/berita/5927525/bnpb-satu-korban-banjir-di-pesisir-selatan-dievakuasi-meninggal",
-      "sumber": "Antara Terkini",
-      "waktu": "2026-12-18T17:25:35+07:00",
-      "label": "DARURAT",
-      "ringkas": "Badan Nasional Penanggulangan Bencana (BNPB) menyatakan satu dari empat orang korban banjir di Kabupaten Pesisir ..."
-    },
-    {
-      "judul": "Gempa Magnitudo 6.8 Guncang Sabu Raijua NTT, Tak Berpotensi Tsunami",
-      "url": "https://www.cnnindonesia.com/nasional/20261218145015-20-1440506/gempa-magnitudo-68-guncang-sabu-raijua-ntt-tak-berpotensi-tsunami",
+      "judul": "Banjir dan Longsor Terjang Mandailing Natal, Akses 6 Kecamatan Lumpuh",
+      "url": "https://www.cnnindonesia.com/nasional/20261218224955-20-1440717/banjir-dan-longsor-terjang-mandailing-natal-akses-6-kecamatan-lumpuh",
       "sumber": "CNN Indonesia",
-      "waktu": "2026-12-18T14:55:11+07:00",
+      "waktu": "2026-12-19T01:30:55+07:00",
       "label": "DARURAT",
-      "ringkas": "Gempa magnitudo 6.8 mengguncang Sabu Raijua, NTT. Pusat gempa berada 102 km Barat Laut dengan kedalaman 98 km. Tidak berpotensi tsunami."
+      "ringkas": "Hujan deras di Mandailing Natal, Sumut, menyebabkan banjir dan longsor, memutus akses jalan di enam kecamatan. Penanganan bencana masih berlangsung."
     },
     {
-      "judul": "Petugas identifikasi 11.785 jiwa terdampak banjir 2 meter di Dompu",
-      "url": "https://www.antaranews.com/berita/5927543/petugas-identifikasi-11785-jiwa-terdampak-banjir-2-meter-di-dompu",
-      "sumber": "Antara Terkini",
-      "waktu": "2026-12-18T17:34:15+07:00",
+      "judul": "Nataru di Jatim, Waspadai 96 Titik Banjir dan 51 Titik Longsor",
+      "url": "https://www.cnnindonesia.com/nasional/20261219101423-20-1440770/nataru-di-jatim-waspadai-96-titik-banjir-dan-51-titik-longsor",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-19T17:00:37+07:00",
       "label": "DARURAT",
-      "ringkas": "Badan Nasional Penanggulangan Bencana (BNPB) menyatakan sementara ada 11.785 jiwa terdampak bencana banjir yang ..."
+      "ringkas": "Pemudik dan wisatawan yang melintasi jalur nasional di Jawa Timur selama libur Nataru 2026/2027 diminta mewaspadai sejumlah titik banjir dan longsor."
+    },
+    {
+      "judul": "Kemensos Selidiki Siswa Sekolah Rakyat Tewas Tenggelam di Banyuwangi",
+      "url": "https://www.cnnindonesia.com/nasional/20261219114348-20-1440811/kemensos-selidiki-siswa-sekolah-rakyat-tewas-tenggelam-di-banyuwangi",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-19T12:50:00+07:00",
+      "label": "DARURAT",
+      "ringkas": "Kemensos akan membentuk tim investigasi untuk mengusut kematian siswa Sekolah Rakyat yang tenggelam di aliran Sungai Blambangan, Banyuwangi, Jumat (18/12)."
+    },
+    {
+      "judul": "Banjir 1,5 Meter Rendam Kampung Lengkak Bekasi, Warga Dievakuasi",
+      "url": "https://www.cnnindonesia.com/nasional/20261219064955-20-1440725/banjir-15-meter-rendam-kampung-lengkak-bekasi-warga-dievakuasi",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-19T06:55:33+07:00",
+      "label": "DARURAT",
+      "ringkas": "Banjir setinggi 1-1,5 meter merendam Kampung Lengkak, Kelurahan Bekasi Jaya, Kecamatan Bekasi Timur, Bekasi."
+    }
+  ],
+  "sidebar": [
+    {
+      "judul": "Kapolri Perkuat Pencegahan Karhutla, Target Zero Kebakaran pada 2027",
+      "url": "https://www.cnnindonesia.com/nasional/20261218214838-12-1440709/kapolri-perkuat-pencegahan-karhutla-target-zero-kebakaran-pada-2027",
+      "sumber": "CNN Indonesia",
+      "waktu": "2026-12-19T00:30:14+07:00",
+      "label": "DARURAT",
+      "ringkas": "Kapolri Jenderal Suyudi Ario Seto memperkuat pencegahan karhutla menjelang 2027. Kerja sama lintas sektor diharapkan capai target zero karhutla."
     },
     {
       "judul": "Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi",
@@ -40,24 +58,6 @@
       "waktu": "2026-12-18T17:52:51+07:00",
       "label": "DARURAT",
       "ringkas": "Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini."
-    }
-  ],
-  "sidebar": [
-    {
-      "judul": "Waspada Cuaca Ekstrem Nataru, Jatim Tetapkan Siaga Darurat Bencana",
-      "url": "https://www.cnnindonesia.com/nasional/20261217194228-20-1440195/waspada-cuaca-ekstrem-nataru-jatim-tetapkan-siaga-darurat-bencana",
-      "sumber": "CNN Indonesia",
-      "waktu": "2026-12-18T02:00:58+07:00",
-      "label": "DARURAT",
-      "ringkas": "Jawa Timur siaga darurat bencana jelang libur Nataru 2026-2027. OMC dan alat berat disiapkan untuk mitigasi risiko hujan ekstrem dan longsor."
-    },
-    {
-      "judul": "Tebing Kali Nyencle Depok Longsor, Puluhan Rumah Terdampak",
-      "url": "https://www.cnnindonesia.com/nasional/20261217195008-20-1440197/tebing-kali-nyencle-depok-longsor-puluhan-rumah-terdampak",
-      "sumber": "CNN Indonesia",
-      "waktu": "2026-12-17T20:58:06+07:00",
-      "label": "DARURAT",
-      "ringkas": "Longsor tebing bantaran Kali Nyencle di Depok akibat hujan deras, puluhan rumah terdampak. Tidak ada korban jiwa. Penanganan darurat sedang dilakukan."
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 title: "jakarta printer"
-date: "2026-12-18T10:58:24.748763+00:00"
+date: "2026-12-19T10:29:29.055059+00:00"
 slug: "jakarta-printer"
 nama: "jakarta printer"
 logo_url: "/logos/deskprint-jakarta-printer-d1cd4e7d.jpg"

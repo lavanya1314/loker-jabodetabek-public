@@ -1,6 +1,6 @@
 ---
 title: "Zeppelin Indonesia"
-date: "2026-12-18T10:58:24.774088+00:00"
+date: "2026-12-19T10:29:29.070680+00:00"
 slug: "zeppelin-indonesia"
 nama: "Zeppelin Indonesia"
 logo_url: "/logos/lowongan-kerja-manager-produksi-manufaktur-zeppelin-indonesia-6443f72b.png"

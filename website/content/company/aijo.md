@@ -1,6 +1,6 @@
 ---
 title: "AIJO"
-date: "2026-12-18T10:58:24.776067+00:00"
+date: "2026-12-19T10:29:29.074800+00:00"
 slug: "aijo"
 nama: "AIJO"
 logo_url: "/logos/operator-jahit-aijo-aa67f2c6.png"

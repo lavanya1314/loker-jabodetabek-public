@@ -1,6 +1,6 @@
 ---
 title: "NGL Burger Joint"
-date: "2026-12-18T10:58:24.670141+00:00"
+date: "2026-12-19T10:29:29.038282+00:00"
 slug: "ngl-burger-joint"
 nama: "NGL Burger Joint"
 logo_url: "/logos/accounting-finance-manager-ngl-burger-joint-c05e2f87.jpg"

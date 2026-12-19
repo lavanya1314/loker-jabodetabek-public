@@ -1,6 +1,6 @@
 ---
 title: "Joven Electric Indonesia"
-date: "2026-12-18T10:58:24.779602+00:00"
+date: "2026-12-19T10:29:29.082222+00:00"
 slug: "joven-electric-indonesia"
 nama: "Joven Electric Indonesia"
 logo_url: "/logos/sales-canvassing-joven-electric-indonesia-a853d672.png"
