@@ -1,6 +1,6 @@
 ---
 title: "PT Artomoro Prima Langgeng"
-date: "2026-12-19T10:29:29.078927+00:00"
+date: "2026-12-20T10:34:25.088110+00:00"
 slug: "pt-artomoro-prima-langgeng"
 nama: "PT Artomoro Prima Langgeng"
 logo_url: "/logos/product-sales-executive-pt-artomoro-prima-langgeng-98b71faf.png"

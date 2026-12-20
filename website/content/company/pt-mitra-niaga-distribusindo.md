@@ -1,6 +1,6 @@
 ---
 title: "PT MITRA NIAGA DISTRIBUSINDO"
-date: "2026-12-19T10:29:29.042759+00:00"
+date: "2026-12-20T10:34:25.064920+00:00"
 slug: "pt-mitra-niaga-distribusindo"
 nama: "PT MITRA NIAGA DISTRIBUSINDO"
 logo_url: "/logos/admin-piutang-depok-pt-mitra-niaga-distribusindo-10999c46.jpg"

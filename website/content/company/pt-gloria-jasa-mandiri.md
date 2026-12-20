@@ -1,6 +1,6 @@
 ---
 title: "PT. Gloria Jasa Mandiri"
-date: "2026-12-19T10:29:29.056083+00:00"
+date: "2026-12-20T10:34:25.073870+00:00"
 slug: "pt-gloria-jasa-mandiri"
 nama: "PT. Gloria Jasa Mandiri"
 logo_url: "/logos/direct-sales-isp-bekasi-cibubur-bogor-pt-gloria-jasa-mandiri-bf304918.png"

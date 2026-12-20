@@ -1,6 +1,6 @@
 ---
 title: "Storia Coffee"
-date: "2026-12-19T10:29:29.071486+00:00"
+date: "2026-12-20T10:34:25.083608+00:00"
 slug: "storia-coffee"
 nama: "Storia Coffee"
 logo_url: "/logos/manager-operasional-storia-coffee-89160228.png"

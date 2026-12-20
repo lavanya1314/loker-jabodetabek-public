@@ -1,6 +1,6 @@
 ---
 title: "Mini Laba Indonesia"
-date: "2026-12-19T10:29:29.108392+00:00"
+date: "2026-12-20T10:34:25.104288+00:00"
 slug: "mini-laba-indonesia"
 nama: "Mini Laba Indonesia"
 logo_url: "/logos/translator-mandarin-mini-laba-indonesia-10885c53.jpg"

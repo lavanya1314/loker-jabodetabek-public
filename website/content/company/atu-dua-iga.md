@@ -1,6 +1,6 @@
 ---
 title: "Atu Dua Iga"
-date: "2026-12-19T10:29:29.068752+00:00"
+date: "2026-12-20T10:34:25.081901+00:00"
 slug: "atu-dua-iga"
 nama: "Atu Dua Iga"
 logo_url: "/logos/kitchen-helper-atu-dua-iga-f8eda97b.png"

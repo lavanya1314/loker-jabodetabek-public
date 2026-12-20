@@ -1,6 +1,6 @@
 ---
 title: "BDOD s k i n"
-date: "2026-12-19T10:29:29.081513+00:00"
+date: "2026-12-20T10:34:25.090002+00:00"
 slug: "bdod-s-k-i-n"
 nama: "BDOD s k i n"
 logo_url: "/logos/sales-and-marketing-intern-bdod-s-k-i-n-b0efabe5.png"

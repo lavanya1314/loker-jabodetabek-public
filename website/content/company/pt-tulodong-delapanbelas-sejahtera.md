@@ -1,6 +1,6 @@
 ---
 title: "PT.TULODONG DELAPANBELAS SEJAHTERA"
-date: "2026-12-19T10:29:29.090570+00:00"
+date: "2026-12-20T10:34:25.095978+00:00"
 slug: "pt-tulodong-delapanbelas-sejahtera"
 nama: "PT.TULODONG DELAPANBELAS SEJAHTERA"
 logo_url: "/logos/server-pt-tulodong-delapanbelas-sejahtera-f6313a02.png"

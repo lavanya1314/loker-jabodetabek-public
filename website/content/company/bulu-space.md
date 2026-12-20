@@ -1,6 +1,6 @@
 ---
 title: "Bulu Space"
-date: "2026-12-19T10:29:29.109574+00:00"
+date: "2026-12-20T10:34:25.105053+00:00"
 slug: "bulu-space"
 nama: "Bulu Space"
 logo_url: "/logos/waxing-therapist-bulu-space-1425cffc.jpg"
