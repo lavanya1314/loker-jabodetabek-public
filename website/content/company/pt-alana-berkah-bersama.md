@@ -1,6 +1,6 @@
 ---
 title: "PT ALANA BERKAH BERSAMA"
-date: "2026-12-20T10:34:25.067349+00:00"
+date: "2026-12-21T12:43:55.221776+00:00"
 slug: "pt-alana-berkah-bersama"
 nama: "PT ALANA BERKAH BERSAMA"
 logo_url: "/logos/barista-frontliner-pt-alana-berkah-bersama-ed2622f9.png"

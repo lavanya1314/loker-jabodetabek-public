@@ -1,6 +1,6 @@
 ---
 title: "RoseJas"
-date: "2026-12-20T10:34:25.078065+00:00"
+date: "2026-12-21T12:43:55.232406+00:00"
 slug: "rosejas"
 nama: "RoseJas"
 logo_url: "/logos/host-live-rosejas-3d67213d.png"

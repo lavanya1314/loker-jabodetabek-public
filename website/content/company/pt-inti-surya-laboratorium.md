@@ -1,6 +1,6 @@
 ---
 title: "PT INTI SURYA LABORATORIUM"
-date: "2026-12-20T10:34:25.102047+00:00"
+date: "2026-12-21T12:43:55.256579+00:00"
 slug: "pt-inti-surya-laboratorium"
 nama: "PT INTI SURYA LABORATORIUM"
 logo_url: "/logos/technical-control-pt-inti-surya-laboratorium-d14192be.png"

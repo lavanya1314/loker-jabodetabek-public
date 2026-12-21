@@ -1,13 +1,13 @@
 ---
 title: "PT Pesta Pora Abadi (Mie Gacoan)"
-date: "2026-12-20T10:34:25.075380+00:00"
+date: "2026-12-21T12:43:55.229812+00:00"
 slug: "pt-pesta-pora-abadi-mie-gacoan"
 nama: "PT Pesta Pora Abadi (Mie Gacoan)"
 logo_url: "/logos/floor-leader-bogor-kp-warnasari-barat-pt-pesta-pora-abadi-mie-gacoan-cc026155.png"
 deskripsi: ""
 deskripsi_perusahaan: ""
 website: "https://www.kitalulus.com/lowongan/detail/floor-leader-bogor-kp-warnasari-barat-blol"
-lowongan_count: 2
+lowongan_count: 3
 rata_gaji: 0
 rata_gaji_text: ""
 verifikasi_status: "belum_dicek"

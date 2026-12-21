@@ -1,6 +1,6 @@
 ---
 title: "Wanda House of Jewels"
-date: "2026-12-20T10:34:25.099640+00:00"
+date: "2026-12-21T12:43:55.253876+00:00"
 slug: "wanda-house-of-jewels"
 nama: "Wanda House of Jewels"
 logo_url: "/logos/store-manager-wanda-house-of-jewels-d4574e78.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "Tech Xpert"
-date: "2026-12-20T10:34:25.069799+00:00"
+date: "2026-12-21T12:43:55.224435+00:00"
 slug: "tech-xpert"
 nama: "Tech Xpert"
 logo_url: "/logos/creative-content-designer-tech-xpert-c3051035.png"
