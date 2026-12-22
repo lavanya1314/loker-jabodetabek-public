@@ -1,6 +1,6 @@
 ---
 title: "Agency Host Dance"
-date: "2026-12-21T12:43:55.235011+00:00"
+date: "2026-12-22T12:23:08.779740+00:00"
 slug: "agency-host-dance"
 nama: "Agency Host Dance"
 logo_url: "/logos/hr-rekrutmen-agency-host-dance-da65cbcb.png"

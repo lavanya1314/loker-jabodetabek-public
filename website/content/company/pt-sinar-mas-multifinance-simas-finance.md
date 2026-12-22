@@ -1,6 +1,6 @@
 ---
 title: "PT Sinar Mas Multifinance (Simas Finance)"
-date: "2026-12-21T12:43:55.224624+00:00"
+date: "2026-12-22T12:23:08.766543+00:00"
 slug: "pt-sinar-mas-multifinance-simas-finance"
 nama: "PT Sinar Mas Multifinance (Simas Finance)"
 logo_url: "/logos/credit-analyst-pt-sinar-mas-multifinance-simas-finance-42482613.png"

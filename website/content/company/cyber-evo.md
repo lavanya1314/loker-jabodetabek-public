@@ -1,6 +1,6 @@
 ---
 title: "Cyber Evo"
-date: "2026-12-21T12:43:55.217429+00:00"
+date: "2026-12-22T12:23:08.758634+00:00"
 slug: "cyber-evo"
 nama: "Cyber Evo"
 logo_url: "/logos/admin-cs-cyber-evo-6cacc814.png"

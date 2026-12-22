@@ -1,6 +1,6 @@
 ---
 title: "Media Cipta Network"
-date: "2026-12-21T12:43:55.234569+00:00"
+date: "2026-12-22T12:23:08.779153+00:00"
 slug: "media-cipta-network"
 nama: "Media Cipta Network"
 logo_url: "/logos/hr-generalist-media-cipta-network-b45a55b1.png"

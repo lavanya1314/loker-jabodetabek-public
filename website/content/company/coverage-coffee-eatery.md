@@ -1,6 +1,6 @@
 ---
 title: "coverage coffee & eatery"
-date: "2026-12-21T12:43:55.254746+00:00"
+date: "2026-12-22T12:23:08.802005+00:00"
 slug: "coverage-coffee-eatery"
 nama: "coverage coffee & eatery"
 logo_url: "/logos/supervisor-f-b-coverage-coffee-eatery-485a639f.png"

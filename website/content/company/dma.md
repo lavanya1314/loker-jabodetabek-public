@@ -1,6 +1,6 @@
 ---
 title: "DMA"
-date: "2026-12-21T12:43:55.222599+00:00"
+date: "2026-12-22T12:23:08.764227+00:00"
 slug: "dma"
 nama: "DMA"
 logo_url: "/logos/business-development-partner-dma-6cb1f478.jpg"

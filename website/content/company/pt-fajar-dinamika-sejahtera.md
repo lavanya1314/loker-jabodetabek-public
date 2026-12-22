@@ -1,6 +1,6 @@
 ---
 title: "PT Fajar Dinamika Sejahtera"
-date: "2026-12-21T12:43:55.228877+00:00"
+date: "2026-12-22T12:23:08.771997+00:00"
 slug: "pt-fajar-dinamika-sejahtera"
 nama: "PT Fajar Dinamika Sejahtera"
 logo_url: "/logos/drafter-interior-designer-pt-fajar-dinamika-sejahtera-10d1ecfd.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT SATO SARA SEMESTA"
-date: "2026-12-21T12:43:55.249327+00:00"
+date: "2026-12-22T12:23:08.795542+00:00"
 slug: "pt-sato-sara-semesta"
 nama: "PT SATO SARA SEMESTA"
 logo_url: "/logos/sales-pt-sato-sara-semesta-185c8d56.png"

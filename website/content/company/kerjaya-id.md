@@ -1,6 +1,6 @@
 ---
 title: "Kerjaya.id"
-date: "2026-12-21T12:43:55.222198+00:00"
+date: "2026-12-22T12:23:08.763790+00:00"
 slug: "kerjaya-id"
 nama: "Kerjaya.id"
 logo_url: "/logos/brand-promotor-kerjaya-id-02908cc0.png"
