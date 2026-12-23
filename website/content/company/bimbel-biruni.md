@@ -1,6 +1,6 @@
 ---
 title: "Bimbel Biruni"
-date: "2026-12-22T12:23:08.784162+00:00"
+date: "2026-12-23T11:59:38.539041+00:00"
 slug: "bimbel-biruni"
 nama: "Bimbel Biruni"
 logo_url: "/logos/mentor-tka-matematika-bimbel-biruni-project-boss-bimbel-biruni-6035e69a.png"

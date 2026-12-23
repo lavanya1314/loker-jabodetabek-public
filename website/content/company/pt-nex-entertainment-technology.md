@@ -1,6 +1,6 @@
 ---
 title: "PT NEX Entertainment technology"
-date: "2026-12-22T12:23:08.802701+00:00"
+date: "2026-12-23T11:59:38.561181+00:00"
 slug: "pt-nex-entertainment-technology"
 nama: "PT NEX Entertainment technology"
 logo_url: "/logos/supir-pribadi-pt-nex-entertainment-technology-443f0fbe.png"

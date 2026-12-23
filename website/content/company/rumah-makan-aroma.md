@@ -1,6 +1,6 @@
 ---
 title: "Rumah Makan Aroma"
-date: "2026-12-22T12:23:08.799453+00:00"
+date: "2026-12-23T11:59:38.557509+00:00"
 slug: "rumah-makan-aroma"
 nama: "Rumah Makan Aroma"
 logo_url: "/logos/staff-central-kitchen-rumah-makan-aroma-5076cb3f.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT. Nex Media Indonesia"
-date: "2026-12-22T12:23:08.777283+00:00"
+date: "2026-12-23T11:59:38.524326+00:00"
 slug: "pt-nex-media-indonesia"
 nama: "PT. Nex Media Indonesia"
 logo_url: "/logos/host-live-streaming-entertaiment-pt-nex-media-indonesia-241d51f8.webp"

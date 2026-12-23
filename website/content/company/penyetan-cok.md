@@ -1,6 +1,6 @@
 ---
 title: "Penyetan Cok"
-date: "2026-12-22T12:23:08.765614+00:00"
+date: "2026-12-23T11:59:38.509794+00:00"
 slug: "penyetan-cok"
 nama: "Penyetan Cok"
 logo_url: "/logos/cook-penempatan-penyetan-cok-super-mall-karawaci-penyetan-cok-66137918.png"

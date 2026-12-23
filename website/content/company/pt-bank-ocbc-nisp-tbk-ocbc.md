@@ -1,6 +1,6 @@
 ---
 title: "PT Bank OCBC NISP Tbk (OCBC)"
-date: "2026-12-22T12:23:08.770935+00:00"
+date: "2026-12-23T11:59:38.516695+00:00"
 slug: "pt-bank-ocbc-nisp-tbk-ocbc"
 nama: "PT Bank OCBC NISP Tbk (OCBC)"
 logo_url: "/logos/direct-sales-career-program-dscp-pt-bank-ocbc-nisp-tbk-ocbc-a743edd2.png"

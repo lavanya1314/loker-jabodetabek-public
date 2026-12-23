@@ -1,6 +1,6 @@
 ---
 title: "PT Mandiri Andalan Utama"
-date: "2026-12-22T12:23:08.766815+00:00"
+date: "2026-12-23T11:59:38.511559+00:00"
 slug: "pt-mandiri-andalan-utama"
 nama: "PT Mandiri Andalan Utama"
 logo_url: "/logos/credit-marketing-officer-pt-mandiri-andalan-utama-16e191f3.png"

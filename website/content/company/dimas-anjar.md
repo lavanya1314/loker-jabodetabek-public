@@ -1,6 +1,6 @@
 ---
 title: "Dimas Anjar"
-date: "2026-12-22T12:23:08.804730+00:00"
+date: "2026-12-23T11:59:38.563277+00:00"
 slug: "dimas-anjar"
 nama: "Dimas Anjar"
 logo_url: "/logos/telemarketing-dimas-anjar-338e73a4.png"

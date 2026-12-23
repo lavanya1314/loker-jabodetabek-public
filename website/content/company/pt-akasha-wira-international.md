@@ -1,6 +1,6 @@
 ---
 title: "PT Akasha Wira International"
-date: "2026-12-22T12:23:08.772494+00:00"
+date: "2026-12-23T11:59:38.518637+00:00"
 slug: "pt-akasha-wira-international"
 nama: "PT Akasha Wira International"
 logo_url: "/logos/driver-delivery-lenteng-agung-pt-akasha-wira-international-b98808e9.jpg"

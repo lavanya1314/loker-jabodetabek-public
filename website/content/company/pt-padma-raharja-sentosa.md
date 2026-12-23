@@ -1,13 +1,13 @@
 ---
 title: "PT Padma Raharja Sentosa"
-date: "2026-12-22T12:23:08.797497+00:00"
+date: "2026-12-23T11:59:38.555305+00:00"
 slug: "pt-padma-raharja-sentosa"
 nama: "PT Padma Raharja Sentosa"
 logo_url: "/logos/specialist-telemarketing-cc-syariah-tangerang-karawaci-pt-padma-raharj-b3cbd73c.png"
 deskripsi: ""
 deskripsi_perusahaan: ""
 website: "https://www.kitalulus.com/lowongan/detail/specialist-telemarketing-cc-syariah-tangerang-ka-1vy6"
-lowongan_count: 3
+lowongan_count: 4
 rata_gaji: 9200000
 rata_gaji_text: "9.2 jt /bulan"
 verifikasi_status: "belum_dicek"

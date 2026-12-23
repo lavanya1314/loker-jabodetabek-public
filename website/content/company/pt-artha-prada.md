@@ -1,6 +1,6 @@
 ---
 title: "PT Artha Prada"
-date: "2026-12-22T12:23:08.770686+00:00"
+date: "2026-12-23T11:59:38.516366+00:00"
 slug: "pt-artha-prada"
 nama: "PT Artha Prada"
 logo_url: "/logos/digital-marketing-officer-pt-artha-prada-ceb9bca7.png"
