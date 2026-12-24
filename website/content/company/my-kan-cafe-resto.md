@@ -1,6 +1,6 @@
 ---
 title: "MY.KAN Cafe & Resto"
-date: "2026-12-23T11:59:38.535396+00:00"
+date: "2026-12-24T12:06:24.080082+00:00"
 slug: "my-kan-cafe-resto"
 nama: "MY.KAN Cafe & Resto"
 logo_url: "/logos/kitchen-staff-my-kan-cafe-resto-52149371.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Swakarya Insan Mandiri (Inhouse Recruitment)"
-date: "2026-12-23T11:59:38.543922+00:00"
+date: "2026-12-24T12:06:24.111068+00:00"
 slug: "pt-swakarya-insan-mandiri-inhouse-recruitment"
 nama: "PT Swakarya Insan Mandiri (Inhouse Recruitment)"
 logo_url: "/logos/problem-account-officer-bekasi-pt-swakarya-insan-mandiri-inhouse-recru-07b3684b.png"

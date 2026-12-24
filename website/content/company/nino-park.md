@@ -1,6 +1,6 @@
 ---
 title: "Nino Park"
-date: "2026-12-23T11:59:38.550412+00:00"
+date: "2026-12-24T12:06:24.117001+00:00"
 slug: "nino-park"
 nama: "Nino Park"
 logo_url: "/logos/sales-marketing-nino-park-2957a507.png"

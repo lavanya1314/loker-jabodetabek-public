@@ -1,6 +1,6 @@
 ---
 title: "PT. Partner Impian Milenial"
-date: "2026-12-23T11:59:38.552911+00:00"
+date: "2026-12-24T12:06:24.119253+00:00"
 slug: "pt-partner-impian-milenial"
 nama: "PT. Partner Impian Milenial"
 logo_url: "/logos/sales-pt-partner-impian-milenial-dfa8f74c.png"

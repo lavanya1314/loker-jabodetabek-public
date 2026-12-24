@@ -1,6 +1,6 @@
 ---
 title: "PT Berjaya Makmur Sukses Indotama"
-date: "2026-12-23T11:59:38.538763+00:00"
+date: "2026-12-24T12:06:24.107039+00:00"
 slug: "pt-berjaya-makmur-sukses-indotama"
 nama: "PT Berjaya Makmur Sukses Indotama"
 logo_url: "/logos/marketing-pt-berjaya-makmur-sukses-indotama-29cd50af.png"

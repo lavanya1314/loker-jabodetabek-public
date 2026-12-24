@@ -1,6 +1,6 @@
 ---
 title: "PT CITARASA KULINER INDONESIA (CIMOL BOJOT AA)"
-date: "2026-12-23T11:59:38.512296+00:00"
+date: "2026-12-24T12:06:24.067046+00:00"
 slug: "pt-citarasa-kuliner-indonesia-cimol-bojot-aa"
 nama: "PT CITARASA KULINER INDONESIA (CIMOL BOJOT AA)"
 logo_url: "/logos/crew-kios-cimol-bojot-aa-area-tangerang-pt-citarasa-kuliner-indonesia--dea9385f.png"

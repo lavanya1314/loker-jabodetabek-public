@@ -1,6 +1,6 @@
 ---
 title: "Ayam Goreng Cabe Ijo Mas Hendy"
-date: "2026-12-23T11:59:38.513987+00:00"
+date: "2026-12-24T12:06:24.068417+00:00"
 slug: "ayam-goreng-cabe-ijo-mas-hendy"
 nama: "Ayam Goreng Cabe Ijo Mas Hendy"
 logo_url: "/logos/crew-store-lippo-cikarang-p-ayam-goreng-cabe-ijo-mas-hendy-162b22d8.png"

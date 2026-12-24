@@ -1,6 +1,6 @@
 ---
 title: "Hani"
-date: "2026-12-23T11:59:38.547230+00:00"
+date: "2026-12-24T12:06:24.113547+00:00"
 slug: "hani"
 nama: "Hani"
 logo_url: "/logos/sales-assistant-hani-bcc204a4.jpg"

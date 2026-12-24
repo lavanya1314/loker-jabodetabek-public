@@ -1,6 +1,6 @@
 ---
 title: "Dendi chairul"
-date: "2026-12-23T11:59:38.541881+00:00"
+date: "2026-12-24T12:06:24.109587+00:00"
 slug: "dendi-chairul"
 nama: "Dendi chairul"
 logo_url: "/logos/pathien-relationship-officer-dendi-chairul-605a1b26.jpg"

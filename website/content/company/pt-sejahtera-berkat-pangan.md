@@ -1,6 +1,6 @@
 ---
 title: "PT Sejahtera Berkat Pangan"
-date: "2026-12-23T11:59:38.500403+00:00"
+date: "2026-12-24T12:06:24.057493+00:00"
 slug: "pt-sejahtera-berkat-pangan"
 nama: "PT Sejahtera Berkat Pangan"
 logo_url: "/logos/admin-data-entry-pt-sejahtera-berkat-pangan-36bbf7b8.png"
