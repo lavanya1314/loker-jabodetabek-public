@@ -1,6 +1,6 @@
 ---
 title: "Aleesia Coffee and Kitchen"
-date: "2026-12-24T12:06:24.079586+00:00"
+date: "2026-12-25T11:55:41.948609+00:00"
 slug: "aleesia-coffee-and-kitchen"
 nama: "Aleesia Coffee and Kitchen"
 logo_url: "/logos/kitchen-cook-staff-aleesia-coffee-and-kitchen-873fc07d.png"

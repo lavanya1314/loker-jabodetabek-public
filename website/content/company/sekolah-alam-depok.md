@@ -1,6 +1,6 @@
 ---
 title: "Sekolah alam Depok"
-date: "2026-12-24T12:06:24.064918+00:00"
+date: "2026-12-25T11:55:41.934957+00:00"
 slug: "sekolah-alam-depok"
 nama: "Sekolah alam Depok"
 logo_url: "/logos/cook-helper-asisten-dapur-sekolah-alam-depok-d2547bfc.jpg"

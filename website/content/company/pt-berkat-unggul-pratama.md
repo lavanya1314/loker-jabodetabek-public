@@ -1,6 +1,6 @@
 ---
 title: "PT. BERKAT UNGGUL PRATAMA"
-date: "2026-12-24T12:06:24.074463+00:00"
+date: "2026-12-25T11:55:41.943538+00:00"
 slug: "pt-berkat-unggul-pratama"
 nama: "PT. BERKAT UNGGUL PRATAMA"
 logo_url: "/logos/helper-gudang-pt-berkat-unggul-pratama-de976c07.png"

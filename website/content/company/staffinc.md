@@ -1,6 +1,6 @@
 ---
 title: "Staffinc"
-date: "2026-12-24T12:06:24.121611+00:00"
+date: "2026-12-25T11:55:41.966152+00:00"
 slug: "staffinc"
 nama: "Staffinc"
 logo_url: "/logos/spg-event-greenfields-staffinc-736e22b5.png"

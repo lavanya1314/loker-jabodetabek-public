@@ -1,14 +1,14 @@
 ---
 title: "Woods Family Massage and Reflexology"
-date: "2026-12-24T12:06:24.072961+00:00"
+date: "2026-12-25T11:55:41.957753+00:00"
 slug: "woods-family-massage-and-reflexology"
 nama: "Woods Family Massage and Reflexology"
-logo_url: "/logos/front-desk-receptionist-woods-family-massage-and-reflexology-c4085ed9.png"
+logo_url: "/logos/reflexology-therapist-woods-family-massage-and-reflexology-b43a305f.png"
 deskripsi: ""
 deskripsi_perusahaan: ""
-website: "https://www.kitalulus.com/lowongan/detail/front-desk-receptionist-h9vj"
-lowongan_count: 2
-rata_gaji: 3800000
-rata_gaji_text: "3.8 jt /bulan"
+website: "https://www.kitalulus.com/lowongan/detail/reflexology-therapist-netl"
+lowongan_count: 1
+rata_gaji: 4800000
+rata_gaji_text: "4.8 jt /bulan"
 verifikasi_status: "belum_dicek"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "PT. ABHIRAMA ANTARES CIPTADAHAYU"
-date: "2026-12-24T12:06:24.107535+00:00"
+date: "2026-12-25T11:55:41.952425+00:00"
 slug: "pt-abhirama-antares-ciptadahayu"
 nama: "PT. ABHIRAMA ANTARES CIPTADAHAYU"
 logo_url: "/logos/merchandiser-pt-abhirama-antares-ciptadahayu-861207fc.jpg"

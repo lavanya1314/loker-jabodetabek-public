@@ -1,6 +1,6 @@
 ---
 title: "Ducy Management"
-date: "2026-12-24T12:06:24.058062+00:00"
+date: "2026-12-25T11:55:41.928539+00:00"
 slug: "ducy-management"
 nama: "Ducy Management"
 logo_url: "/logos/admin-ducy-management-90f0e279.png"

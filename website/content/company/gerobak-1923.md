@@ -1,6 +1,6 @@
 ---
 title: "Gerobak 1923"
-date: "2026-12-24T12:06:24.080320+00:00"
+date: "2026-12-25T11:55:41.949340+00:00"
 slug: "gerobak-1923"
 nama: "Gerobak 1923"
 logo_url: "/logos/kurir-motor-gerobak-1923-79f280cd.png"

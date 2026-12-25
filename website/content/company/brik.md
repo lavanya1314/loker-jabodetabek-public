@@ -1,6 +1,6 @@
 ---
 title: "BRIK"
-date: "2026-12-24T12:06:24.057772+00:00"
+date: "2026-12-25T11:55:41.928284+00:00"
 slug: "brik"
 nama: "BRIK"
 logo_url: "/logos/admin-dispatch-brik-3095fab2.jpg"
