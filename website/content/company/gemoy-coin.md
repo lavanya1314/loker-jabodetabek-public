@@ -1,6 +1,6 @@
 ---
 title: "GEMOY COIN"
-date: "2026-12-25T11:55:41.954328+00:00"
+date: "2026-12-26T11:28:08.033074+00:00"
 slug: "gemoy-coin"
 nama: "GEMOY COIN"
 logo_url: "/logos/outlet-staff-parung-panjang-gemoy-coin-0e01d7d5.jpg"

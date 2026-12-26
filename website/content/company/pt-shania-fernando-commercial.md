@@ -1,6 +1,6 @@
 ---
 title: "PT SHANIA FERNANDO COMMERCIAL"
-date: "2026-12-25T11:55:41.946409+00:00"
+date: "2026-12-26T11:28:08.027426+00:00"
 slug: "pt-shania-fernando-commercial"
 nama: "PT SHANIA FERNANDO COMMERCIAL"
 logo_url: "/logos/host-live-streaming-pt-shania-fernando-commercial-cc98a408.png"

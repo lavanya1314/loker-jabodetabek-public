@@ -1,6 +1,6 @@
 ---
 title: "PT Aset Mitra Abadi (GeekPlaner)"
-date: "2026-12-25T11:55:41.945684+00:00"
+date: "2026-12-26T11:28:08.027080+00:00"
 slug: "pt-aset-mitra-abadi-geekplaner"
 nama: "PT Aset Mitra Abadi (GeekPlaner)"
 logo_url: "/logos/host-live-streaming-pt-aset-mitra-abadi-geekplaner-474abbae.png"

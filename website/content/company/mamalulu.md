@@ -1,6 +1,6 @@
 ---
 title: "mamalulu"
-date: "2026-12-25T11:55:41.944505+00:00"
+date: "2026-12-26T11:28:08.026138+00:00"
 slug: "mamalulu"
 nama: "mamalulu"
 logo_url: "/logos/host-live-mamalulu-ed473671.png"

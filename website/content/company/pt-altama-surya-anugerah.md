@@ -1,6 +1,6 @@
 ---
 title: "PT Altama Surya Anugerah"
-date: "2026-12-25T11:55:41.968039+00:00"
+date: "2026-12-26T11:28:08.042826+00:00"
 slug: "pt-altama-surya-anugerah"
 nama: "PT Altama Surya Anugerah"
 logo_url: "/logos/staff-event-pt-altama-surya-anugerah-abb085f2.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Virtus Vortexa"
-date: "2026-12-25T11:55:41.969816+00:00"
+date: "2026-12-26T11:28:08.044046+00:00"
 slug: "pt-virtus-vortexa"
 nama: "PT Virtus Vortexa"
 logo_url: "/logos/store-supervisor-f-b-kagawa-otori-gading-serpong-pt-virtus-vortexa-3008182b.png"

@@ -1,6 +1,6 @@
 ---
 title: "Zac's Laundry"
-date: "2026-12-25T11:55:41.948378+00:00"
+date: "2026-12-26T11:28:08.028858+00:00"
 slug: "zac-s-laundry"
 nama: "Zac's Laundry"
 logo_url: "/logos/kasir-customer-service-laundry-zac-s-laundry-cc97a635.png"

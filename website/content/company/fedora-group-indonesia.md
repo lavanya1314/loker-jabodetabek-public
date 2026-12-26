@@ -1,6 +1,6 @@
 ---
 title: "FEDORA GROUP INDONESIA"
-date: "2026-12-25T11:55:41.958000+00:00"
+date: "2026-12-26T11:28:08.035566+00:00"
 slug: "fedora-group-indonesia"
 nama: "FEDORA GROUP INDONESIA"
 logo_url: "/logos/renewable-energy-sales-fedora-group-indonesia-afadbf2b.png"

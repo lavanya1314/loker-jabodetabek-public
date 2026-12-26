@@ -1,6 +1,6 @@
 ---
 title: "Expediheal"
-date: "2026-12-25T11:55:41.938527+00:00"
+date: "2026-12-26T11:28:08.021668+00:00"
 slug: "expediheal"
 nama: "Expediheal"
 logo_url: "/logos/customer-service-representative-expediheal-c7fe322a.png"

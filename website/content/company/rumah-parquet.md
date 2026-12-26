@@ -1,6 +1,6 @@
 ---
 title: "Rumah Parquet"
-date: "2026-12-25T11:55:41.960912+00:00"
+date: "2026-12-26T11:28:08.037455+00:00"
 slug: "rumah-parquet"
 nama: "Rumah Parquet"
 logo_url: "/logos/sales-executive-rumah-parquet-6f7aadd3.png"

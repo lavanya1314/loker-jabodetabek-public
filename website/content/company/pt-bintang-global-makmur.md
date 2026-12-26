@@ -1,6 +1,6 @@
 ---
 title: "PT. Bintang Global Makmur"
-date: "2026-12-25T11:55:41.945928+00:00"
+date: "2026-12-26T11:28:08.027254+00:00"
 slug: "pt-bintang-global-makmur"
 nama: "PT. Bintang Global Makmur"
 logo_url: "/logos/host-live-streaming-pt-bintang-global-makmur-2e1f0ade.jpg"
