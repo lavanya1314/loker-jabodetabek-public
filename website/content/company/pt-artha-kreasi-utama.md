@@ -1,6 +1,6 @@
 ---
 title: "PT Artha Kreasi Utama"
-date: "2026-12-26T11:28:08.034882+00:00"
+date: "2026-12-27T11:33:20.692451+00:00"
 slug: "pt-artha-kreasi-utama"
 nama: "PT Artha Kreasi Utama"
 logo_url: "/logos/promotor-jabodetabek-pt-artha-kreasi-utama-281e0844.png"

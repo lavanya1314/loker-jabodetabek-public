@@ -1,6 +1,6 @@
 ---
 title: "PT Koleksi Andalan Nusa"
-date: "2026-12-26T11:28:08.022128+00:00"
+date: "2026-12-27T11:33:20.675917+00:00"
 slug: "pt-koleksi-andalan-nusa"
 nama: "PT Koleksi Andalan Nusa"
 logo_url: "/logos/desk-collection-penempatan-bojongsari-depok-pt-koleksi-andalan-nusa-0a8bb942.jpg"

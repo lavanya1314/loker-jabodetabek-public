@@ -1,6 +1,6 @@
 ---
 title: "AIA Indonesia"
-date: "2026-12-26T11:28:08.017300+00:00"
+date: "2026-12-27T11:33:20.666814+00:00"
 slug: "aia-indonesia"
 nama: "AIA Indonesia"
 logo_url: "/logos/bancassurance-life-consultant-bekasi-aia-indonesia-ec5e81cf.png"

@@ -1,6 +1,6 @@
 ---
 title: "RecruitFirst"
-date: "2026-12-26T11:28:08.039238+00:00"
+date: "2026-12-27T11:33:20.697994+00:00"
 slug: "recruitfirst"
 nama: "RecruitFirst"
 logo_url: "/logos/sales-promotor-finance-jakarta-recruitfirst-c37c15a0.png"

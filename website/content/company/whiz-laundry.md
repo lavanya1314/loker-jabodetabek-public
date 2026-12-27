@@ -1,6 +1,6 @@
 ---
 title: "Whiz laundry"
-date: "2026-12-26T11:28:08.043614+00:00"
+date: "2026-12-27T11:33:20.703006+00:00"
 slug: "whiz-laundry"
 nama: "Whiz laundry"
 logo_url: "/logos/staff-marketing-whiz-laundry-41b3757c.png"

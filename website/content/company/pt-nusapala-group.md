@@ -1,6 +1,6 @@
 ---
 title: "PT Nusapala Group"
-date: "2026-12-26T11:28:08.016695+00:00"
+date: "2026-12-27T11:33:20.665876+00:00"
 slug: "pt-nusapala-group"
 nama: "PT Nusapala Group"
 logo_url: "/logos/ar-billing-accounting-internship-jakarta-timur-pt-nusapala-group-a66ebfc5.png"

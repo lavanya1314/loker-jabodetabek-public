@@ -1,6 +1,6 @@
 ---
 title: "CHIKYO Borobudur Karawaci"
-date: "2026-12-26T11:28:08.021516+00:00"
+date: "2026-12-27T11:33:20.675059+00:00"
 slug: "chikyo-borobudur-karawaci"
 nama: "CHIKYO Borobudur Karawaci"
 logo_url: "/logos/crew-toko-chikyo-borobudur-karawaci-7a27587d.png"
