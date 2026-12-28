@@ -1,6 +1,6 @@
 ---
 title: "Bimbel One Learning Center"
-date: "2026-12-27T11:33:20.679453+00:00"
+date: "2026-12-28T13:51:42.903234+00:00"
 slug: "bimbel-one-learning-center"
 nama: "Bimbel One Learning Center"
 logo_url: "/logos/guru-matematika-smp-bimbel-one-learning-center-a44e0804.png"

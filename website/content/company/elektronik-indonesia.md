@@ -1,6 +1,6 @@
 ---
 title: "elektronik indonesia"
-date: "2026-12-27T11:33:20.706375+00:00"
+date: "2026-12-28T13:51:42.928066+00:00"
 slug: "elektronik-indonesia"
 nama: "elektronik indonesia"
 logo_url: "/logos/teknik-otomotif-dan-kendaraan-ringan-elektronik-indonesia-66296424.jpg"

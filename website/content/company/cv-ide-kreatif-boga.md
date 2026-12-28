@@ -1,6 +1,6 @@
 ---
 title: "CV Ide Kreatif Boga"
-date: "2026-12-27T11:33:20.671723+00:00"
+date: "2026-12-28T13:51:42.898480+00:00"
 slug: "cv-ide-kreatif-boga"
 nama: "CV Ide Kreatif Boga"
 logo_url: "/logos/crew-outlet-cv-ide-kreatif-boga-a214f3ba.webp"

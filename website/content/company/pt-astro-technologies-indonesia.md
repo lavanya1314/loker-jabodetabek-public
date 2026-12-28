@@ -1,6 +1,6 @@
 ---
 title: "PT Astro Technologies Indonesia"
-date: "2026-12-27T11:33:20.685437+00:00"
+date: "2026-12-28T13:51:42.909377+00:00"
 slug: "pt-astro-technologies-indonesia"
 nama: "PT Astro Technologies Indonesia"
 logo_url: "/logos/kurir-motor-hub-gajah-mada-pt-astro-technologies-indonesia-4ec1286d.png"

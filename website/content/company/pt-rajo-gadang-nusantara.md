@@ -1,6 +1,6 @@
 ---
 title: "PT. RAJO GADANG NUSANTARA"
-date: "2026-12-27T11:33:20.691495+00:00"
+date: "2026-12-28T13:51:42.914820+00:00"
 slug: "pt-rajo-gadang-nusantara"
 nama: "PT. RAJO GADANG NUSANTARA"
 logo_url: "/logos/pramusaji-dan-rider-gerobak-depok-pt-rajo-gadang-nusantara-9c906188.jpg"

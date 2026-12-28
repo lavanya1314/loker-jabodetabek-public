@@ -1,6 +1,6 @@
 ---
 title: "PT. Guna Karya Elektrik"
-date: "2026-12-27T11:33:20.695068+00:00"
+date: "2026-12-28T13:51:42.917966+00:00"
 slug: "pt-guna-karya-elektrik"
 nama: "PT. Guna Karya Elektrik"
 logo_url: "/logos/sales-engineer-factory-automation-pt-guna-karya-elektrik-5d1c46ef.png"

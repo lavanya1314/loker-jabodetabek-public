@@ -1,6 +1,6 @@
 ---
 title: "Leno Furniture"
-date: "2026-12-27T11:33:20.702641+00:00"
+date: "2026-12-28T13:51:42.924926+00:00"
 slug: "leno-furniture"
 nama: "Leno Furniture"
 logo_url: "/logos/staff-kol-specialist-leno-furniture-df66982e.png"
