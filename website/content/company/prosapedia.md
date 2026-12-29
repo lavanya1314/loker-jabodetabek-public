@@ -1,6 +1,6 @@
 ---
 title: "ProsaPedia"
-date: "2026-12-28T13:51:42.888712+00:00"
+date: "2026-12-29T13:18:37.333567+00:00"
 slug: "prosapedia"
 nama: "ProsaPedia"
 logo_url: "/logos/account-executive-prosapedia-a49b8c12.png"

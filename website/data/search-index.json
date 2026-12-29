@@ -278,6 +278,20 @@
     "date": "2026-11-30T16:52:47.959819+07:00"
   },
   {
+    "slug": "administrator-hr-pt-isg-c63dbbd2",
+    "judul": "Administrator HR",
+    "perusahaan": "Pt.Isg",
+    "lokasi": "Jakarta Selatan, DKI Jakarta",
+    "gaji": "5 jt /bulan",
+    "skills": [
+      "sales"
+    ],
+    "url": "https://glints.com/id/opportunities/jobs/administrator-hr/ec00a1bc-5104-48ab-8d57-a4b140a9b625",
+    "sumber": "glints.com",
+    "badge": "URGENT",
+    "date": "2026-12-29T20:15:35.371921+07:00"
+  },
+  {
     "slug": "ar-billing-accounting-internship-jakarta-timur-pt-nusapala-group-a66ebfc5",
     "judul": "AR Billing (Accounting) Internship - Jakarta Timur",
     "perusahaan": "PT Nusapala Group",
@@ -428,6 +442,20 @@
     "sumber": "glints.com",
     "badge": "BARU",
     "date": "2026-12-05T12:51:52.395635+07:00"
+  },
+  {
+    "slug": "business-consultant-pt-jolink-smart-laundry-3e7a5473",
+    "judul": "Business Consultant",
+    "perusahaan": "PT JOLINK SMART LAUNDRY",
+    "lokasi": "Depok, Jawa Barat",
+    "gaji": "3.5 jt /bulan",
+    "skills": [
+      "sales"
+    ],
+    "url": "https://glints.com/id/opportunities/jobs/business-consultant/677fc58a-90ab-4576-8621-cb0083f95785",
+    "sumber": "glints.com",
+    "badge": "URGENT",
+    "date": "2026-12-29T20:15:35.371921+07:00"
   },
   {
     "slug": "business-development-nolimit-indonesia-6c4cf268",
@@ -626,6 +654,18 @@
     "date": "2026-12-06T12:50:11.368747+07:00"
   },
   {
+    "slug": "crew-kitchen-dapur-produksi-uena-food-3a4a6af1",
+    "judul": "Crew Kitchen (Dapur Produksi)",
+    "perusahaan": "UENA Food",
+    "lokasi": "Kota Depok, Jawa Barat",
+    "gaji": "2.8 jt /bulan",
+    "skills": [],
+    "url": "https://www.kitalulus.com/lowongan/detail/crew-kitchen-dapur-produksi-pxns",
+    "sumber": "www.kitalulus.com",
+    "badge": "URGENT",
+    "date": "2026-12-29T20:15:35.371921+07:00"
+  },
+  {
     "slug": "crew-kitchen-depok-uena-food-5f6dc1d9",
     "judul": "Crew Kitchen (Depok)",
     "perusahaan": "UENA Food",
@@ -736,18 +776,6 @@
     "date": "2026-12-17T18:24:14.511771+07:00"
   },
   {
-    "slug": "crew-restoran-fooheng-hongkong-dimsum-6ce4c844",
-    "judul": "Crew Restoran",
-    "perusahaan": "FooHeng Hongkong Dimsum",
-    "lokasi": "Jakarta Utara, DKI Jakarta",
-    "gaji": "2.6 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/crew-restoran/d490bf7f-d36b-4806-95d6-a2054c00de7c",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
-  },
-  {
     "slug": "crew-store-lippo-cikarang-p-ayam-goreng-cabe-ijo-mas-hendy-162b22d8",
     "judul": "Crew Store Lippo Cikarang (P)",
     "perusahaan": "Ayam Goreng Cabe Ijo Mas Hendy",
@@ -796,18 +824,6 @@
     "date": "2026-11-29T12:48:43.392281+07:00"
   },
   {
-    "slug": "daily-worker-packing-pt-artha-akuada-store-abc0a679",
-    "judul": "Daily Worker Packing",
-    "perusahaan": "PT Artha (Akuada Store)",
-    "lokasi": "Jakarta Pusat, DKI Jakarta",
-    "gaji": "1.3 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/daily-worker-packing/2a9e4d92-b215-40ed-a336-15ce2f633d99",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
-  },
-  {
     "slug": "desk-collection-jakarta-timur-pt-nusapala-group-de4ddf06",
     "judul": "Desk Collection (Jakarta Timur)",
     "perusahaan": "PT Nusapala Group",
@@ -842,18 +858,6 @@
     "sumber": "www.kitalulus.com",
     "badge": "URGENT",
     "date": "2026-12-25T18:54:25.157127+07:00"
-  },
-  {
-    "slug": "deskprint-jakarta-printer-d1cd4e7d",
-    "judul": "DESKPRINT",
-    "perusahaan": "jakarta printer",
-    "lokasi": "Jakarta Pusat, DKI Jakarta",
-    "gaji": "0.3 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/deskprint/e36436f2-124f-4fa2-b525-3f82c097c86b",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "digital-marketing-officer-pt-artha-prada-ceb9bca7",
@@ -1208,6 +1212,18 @@
     "date": "2026-11-30T16:52:47.959819+07:00"
   },
   {
+    "slug": "host-live-streaming-pt-artha-kreasi-utama-86471af3",
+    "judul": "HOST LIVE STREAMING",
+    "perusahaan": "PT Artha Kreasi Utama",
+    "lokasi": "Kota Bekasi, Jawa Barat",
+    "gaji": "4.6 jt /bulan",
+    "skills": [],
+    "url": "https://www.kitalulus.com/lowongan/detail/host-live-streaming-d3vp",
+    "sumber": "www.kitalulus.com",
+    "badge": "BARU",
+    "date": "2026-12-29T20:15:35.371921+07:00"
+  },
+  {
     "slug": "host-live-streaming-pt-aset-mitra-abadi-geekplaner-474abbae",
     "judul": "Host Live Streaming",
     "perusahaan": "PT Aset Mitra Abadi (GeekPlaner)",
@@ -1218,18 +1234,6 @@
     "sumber": "glints.com",
     "badge": "URGENT",
     "date": "2026-12-07T13:00:04.344220+07:00"
-  },
-  {
-    "slug": "host-live-streaming-pt-bintang-global-makmur-2e1f0ade",
-    "judul": "Host Live Streaming",
-    "perusahaan": "PT. Bintang Global Makmur",
-    "lokasi": "Jakarta Utara, DKI Jakarta",
-    "gaji": "4.8 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/host-live-streaming/a1476601-5042-4daa-81be-1b49b33f522a",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "host-live-streaming-tiktok-entertainment-1-group-5-9-orang-doumi-2cd7ecaa",
@@ -1268,18 +1272,6 @@
     "sumber": "glints.com",
     "badge": "BARU",
     "date": "2026-12-15T04:54:36.418168+07:00"
-  },
-  {
-    "slug": "hr-recruitment-specialist-pt-kekal-abadi-packindo-esm-f67e2aac",
-    "judul": "HR Recruitment Specialist",
-    "perusahaan": "PT Kekal Abadi Packindo (ESM)",
-    "lokasi": "Jakarta Barat, DKI Jakarta",
-    "gaji": "7 jt /bulan",
-    "skills": [],
-    "url": "https://www.kitalulus.com/lowongan/detail/hr-recruitment-specialist-ck1x",
-    "sumber": "www.kitalulus.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "hr-rekrutmen-agency-host-dance-da65cbcb",
@@ -1332,6 +1324,23 @@
     "sumber": "glints.com",
     "badge": "BARU",
     "date": "2026-12-26T18:24:51.091610+07:00"
+  },
+  {
+    "slug": "junior-hris-functional-consultant-lawencon-international-66ff550e",
+    "judul": "Junior HRIS Functional Consultant",
+    "perusahaan": "Lawencon International",
+    "lokasi": "Jakarta Selatan, DKI Jakarta",
+    "gaji": "",
+    "skills": [
+      "java",
+      "python",
+      "sql",
+      "teams"
+    ],
+    "url": "https://glints.com/id/opportunities/jobs/junior-hris-functional-consultant/c030e0ca-86dc-4abb-b9b6-c144ee26936b",
+    "sumber": "glints.com",
+    "badge": "BARU",
+    "date": "2026-12-29T20:15:35.371921+07:00"
   },
   {
     "slug": "kasir-customer-service-laundry-zac-s-laundry-cc97a635",
@@ -1500,6 +1509,18 @@
     "sumber": "www.kitalulus.com",
     "badge": "URGENT",
     "date": "2026-12-15T04:54:36.418168+07:00"
+  },
+  {
+    "slug": "management-trainee-head-of-branch-operations-pt-baraka-sarana-tama-63b21035",
+    "judul": "MANAGEMENT TRAINEE HEAD OF BRANCH OPERATIONS",
+    "perusahaan": "PT Baraka Sarana Tama",
+    "lokasi": "Kabupaten Tangerang, Banten",
+    "gaji": "3.6 jt /bulan",
+    "skills": [],
+    "url": "https://www.kitalulus.com/lowongan/detail/management-trainee-head-of-branch-operations-b5qq",
+    "sumber": "www.kitalulus.com",
+    "badge": "URGENT",
+    "date": "2026-12-29T20:15:35.371921+07:00"
   },
   {
     "slug": "manager-housekeeping-pt-pusat-gadai-indonesia-6923edae",
@@ -1688,18 +1709,6 @@
     "date": "2026-12-10T13:39:49.063816+07:00"
   },
   {
-    "slug": "operator-produksi-pt-kahaptex-textile-6d6be305",
-    "judul": "Operator Produksi",
-    "perusahaan": "PT Kahaptex Textile",
-    "lokasi": "Kabupaten Bogor, Jawa Barat",
-    "gaji": "3.4 jt /bulan",
-    "skills": [],
-    "url": "https://www.kitalulus.com/lowongan/detail/operator-produksi-rsbd",
-    "sumber": "www.kitalulus.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
-  },
-  {
     "slug": "outlet-staff-parung-panjang-gemoy-coin-0e01d7d5",
     "judul": "Outlet Staff (Parung Panjang)",
     "perusahaan": "GEMOY COIN",
@@ -1772,18 +1781,6 @@
     "date": "2026-12-09T13:31:23.318890+07:00"
   },
   {
-    "slug": "penjaga-stand-kebab-zuheir-kebab-53d5ca08",
-    "judul": "Penjaga Stand Kebab",
-    "perusahaan": "Zuheir Kebab",
-    "lokasi": "Bogor, Jawa Barat",
-    "gaji": "1.5 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/penjaga-stand-kebab/e9dcf04e-8536-4a08-95f1-12319e9cd86e",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
-  },
-  {
     "slug": "people-development-gama-culinary-bceee59d",
     "judul": "People Development",
     "perusahaan": "Gama Culinary",
@@ -1821,18 +1818,6 @@
     "sumber": "glints.com",
     "badge": "URGENT",
     "date": "2026-12-16T07:53:39.100073+07:00"
-  },
-  {
-    "slug": "pramusaji-dan-rider-gerobak-depok-pt-rajo-gadang-nusantara-9c906188",
-    "judul": "Pramusaji dan Rider Gerobak - DEPOK",
-    "perusahaan": "PT. RAJO GADANG NUSANTARA",
-    "lokasi": "Depok, Jawa Barat",
-    "gaji": "2.7 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/pramusaji-dan-rider-gerobak-depok/501061e2-9149-4e14-a58d-6cc05e306f71",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "product-sales-executive-pt-artomoro-prima-langgeng-98b71faf",
@@ -1873,20 +1858,6 @@
     "sumber": "www.kitalulus.com",
     "badge": "URGENT",
     "date": "2026-12-17T18:24:14.511771+07:00"
-  },
-  {
-    "slug": "recruiter-intern-tim-tumbuh-f6e2be4f",
-    "judul": "Recruiter Intern",
-    "perusahaan": "Tim Tumbuh",
-    "lokasi": "Jakarta Utara, DKI Jakarta",
-    "gaji": "1.5 jt /bulan",
-    "skills": [
-      "meet"
-    ],
-    "url": "https://glints.com/id/opportunities/jobs/recruiter-intern/0cc9e980-165c-422d-8465-a787d64f8665",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "reflexology-therapist-woods-family-massage-and-reflexology-b43a305f",
@@ -1996,20 +1967,6 @@
     "sumber": "www.kitalulus.com",
     "badge": "BARU",
     "date": "2026-11-30T16:52:47.959819+07:00"
-  },
-  {
-    "slug": "sales-consultant-pt-kraftig-advertising-3e4b048a",
-    "judul": "Sales Consultant",
-    "perusahaan": "PT Kraftig Advertising",
-    "lokasi": "Jakarta Pusat, DKI Jakarta",
-    "gaji": "5 jt /bulan",
-    "skills": [
-      "sales"
-    ],
-    "url": "https://glints.com/id/opportunities/jobs/sales-consultant/291d3c1f-c41e-4ae1-a763-40f00d6a8c16",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "sales-counter-ivaro-cab-graha-raya-nusantara-sakti-group-2c43c06b",
@@ -2176,6 +2133,20 @@
     "sumber": "www.kitalulus.com",
     "badge": "URGENT",
     "date": "2026-12-11T13:28:35.207531+07:00"
+  },
+  {
+    "slug": "sales-performance-aksara-7fd8430f",
+    "judul": "Sales Performance",
+    "perusahaan": "AKSARA",
+    "lokasi": "Jakarta Selatan, DKI Jakarta",
+    "gaji": "7.5 jt /bulan",
+    "skills": [
+      "sales"
+    ],
+    "url": "https://glints.com/id/opportunities/jobs/sales-performance/3f6d27a7-c7ad-4ad3-b6bf-955ca9a191a2",
+    "sumber": "glints.com",
+    "badge": "URGENT",
+    "date": "2026-12-29T20:15:35.371921+07:00"
   },
   {
     "slug": "sales-project-hvac-pt-frostline-indonesia-energi-d9713f1a",
@@ -2396,18 +2367,6 @@
     "date": "2026-12-12T13:20:15.082033+07:00"
   },
   {
-    "slug": "specialist-telemarketing-cc-syariah-tangerang-karawaci-pt-padma-raharj-b3cbd73c",
-    "judul": "Specialist Telemarketing CC Syariah - Tangerang Karawaci",
-    "perusahaan": "PT Padma Raharja Sentosa",
-    "lokasi": "Kota Tangerang, Banten",
-    "gaji": "9.2 jt /bulan",
-    "skills": [],
-    "url": "https://www.kitalulus.com/lowongan/detail/specialist-telemarketing-cc-syariah-tangerang-ka-1vy6",
-    "sumber": "www.kitalulus.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T12:50:37.935087+07:00"
-  },
-  {
     "slug": "spesialist-perbankan-tele-credit-card-kta-jakarta-barat-pt-padma-rahar-30bec33b",
     "judul": "SPESIALIST PERBANKAN TELE CREDIT CARD & KTA - JAKARTA BARAT",
     "perusahaan": "PT Padma Raharja Sentosa",
@@ -2444,6 +2403,18 @@
     "date": "2026-12-17T18:24:14.511771+07:00"
   },
   {
+    "slug": "spg-parfum-reguler-pt-artha-kreasi-utama-3665db1b",
+    "judul": "SPG PARFUM REGULER",
+    "perusahaan": "PT Artha Kreasi Utama",
+    "lokasi": "Jakarta Selatan, DKI Jakarta",
+    "gaji": "4 jt /bulan",
+    "skills": [],
+    "url": "https://www.kitalulus.com/lowongan/detail/spg-parfum-reguler-mdsf",
+    "sumber": "www.kitalulus.com",
+    "badge": "BARU",
+    "date": "2026-12-29T20:15:35.371921+07:00"
+  },
+  {
     "slug": "spg-seasonal-jsm-staffinc-recruitment-partner-annisa-h-09c279e3",
     "judul": "SPG Seasonal JSM",
     "perusahaan": "Staffinc Recruitment Partner - Annisa H",
@@ -2456,20 +2427,6 @@
     "sumber": "glints.com",
     "badge": "URGENT",
     "date": "2026-12-23T18:58:08.602520+07:00"
-  },
-  {
-    "slug": "spg-spb-pt-bangun-rancang-indonesia-kita-51730300",
-    "judul": "SPG/SPB",
-    "perusahaan": "PT. Bangun Rancang Indonesia Kita",
-    "lokasi": "Kota Tangerang, Banten",
-    "gaji": "3.3 jt /bulan",
-    "skills": [
-      "sales"
-    ],
-    "url": "https://www.kitalulus.com/lowongan/detail/retail-sales-representative-jk7n",
-    "sumber": "www.kitalulus.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "spg-store-mall-roemah-sprei-792285fc",
@@ -2722,18 +2679,6 @@
     "date": "2026-12-07T13:00:04.344220+07:00"
   },
   {
-    "slug": "supervisor-makan-bawah-pohon-961cae14",
-    "judul": "Supervisor",
-    "perusahaan": "MAKAN BAWAH POHON",
-    "lokasi": "Bekasi, Jawa Barat",
-    "gaji": "",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/supervisor/a95f89b6-5c8d-4944-9e43-1b52223f34aa",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T12:50:37.935087+07:00"
-  },
-  {
     "slug": "supir-pribadi-pt-bioplast-unggul-6a7ee048",
     "judul": "Supir Pribadi",
     "perusahaan": "Pt. Bioplast Unggul",
@@ -2906,18 +2851,6 @@
     "sumber": "www.kitalulus.com",
     "badge": "URGENT",
     "date": "2026-12-08T12:53:18.892257+07:00"
-  },
-  {
-    "slug": "terapis-reflexology-tangerang-selatan-havanna-family-reflexology-a956627f",
-    "judul": "Terapis Reflexology Tangerang Selatan",
-    "perusahaan": "Havanna Family Reflexology",
-    "lokasi": "Kota Tangerang Selatan, Banten",
-    "gaji": "4 jt /bulan",
-    "skills": [],
-    "url": "https://www.kitalulus.com/lowongan/detail/terapis-reflexology-tangerang-selatan-etwh",
-    "sumber": "www.kitalulus.com",
-    "badge": "BARU",
-    "date": "2026-11-28T12:50:37.935087+07:00"
   },
   {
     "slug": "training-manager-host-trainer-pt-shania-fernando-commercial-c631d9c2",

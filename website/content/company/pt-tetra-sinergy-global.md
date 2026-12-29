@@ -1,6 +1,6 @@
 ---
 title: "PT. Tetra Sinergy Global"
-date: "2026-12-28T13:51:42.903466+00:00"
+date: "2026-12-29T13:18:37.355706+00:00"
 slug: "pt-tetra-sinergy-global"
 nama: "PT. Tetra Sinergy Global"
 logo_url: "/logos/helper-bakery-pt-tetra-sinergy-global-619a64ab.jpg"

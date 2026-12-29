@@ -1,6 +1,6 @@
 ---
 title: "Beans Living"
-date: "2026-12-28T13:51:42.901878+00:00"
+date: "2026-12-29T13:18:37.353105+00:00"
 slug: "beans-living"
 nama: "Beans Living"
 logo_url: "/logos/editor-video-beans-living-c51af69c.png"

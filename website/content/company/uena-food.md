@@ -1,14 +1,14 @@
 ---
 title: "UENA Food"
-date: "2026-12-28T13:51:42.898264+00:00"
+date: "2026-12-29T13:18:37.347770+00:00"
 slug: "uena-food"
 nama: "UENA Food"
-logo_url: "/logos/crew-kitchen-depok-uena-food-5f6dc1d9.png"
+logo_url: "/logos/crew-kitchen-dapur-produksi-uena-food-3a4a6af1.jpg"
 deskripsi: ""
 deskripsi_perusahaan: ""
-website: "https://www.kitalulus.com/lowongan/detail/crew-kitchen-depok-hg8a"
-lowongan_count: 4
-rata_gaji: 2500000
-rata_gaji_text: "2.5 jt /bulan"
+website: "https://www.kitalulus.com/lowongan/detail/crew-kitchen-dapur-produksi-pxns"
+lowongan_count: 5
+rata_gaji: 2575000
+rata_gaji_text: "2.6 jt /bulan"
 verifikasi_status: "belum_dicek"
 ---

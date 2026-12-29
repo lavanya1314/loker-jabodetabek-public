@@ -1,14 +1,14 @@
 ---
 title: "PT Kahaptex Textile"
-date: "2026-12-28T13:51:42.912989+00:00"
+date: "2026-12-29T13:18:37.388740+00:00"
 slug: "pt-kahaptex-textile"
 nama: "PT Kahaptex Textile"
-logo_url: "/logos/operator-produksi-pt-kahaptex-textile-6d6be305.png"
+logo_url: "/logos/teknisi-listrik-pt-kahaptex-textile-d48ec900.png"
 deskripsi: ""
 deskripsi_perusahaan: ""
-website: "https://www.kitalulus.com/lowongan/detail/operator-produksi-rsbd"
-lowongan_count: 2
-rata_gaji: 3400000
-rata_gaji_text: "3.4 jt /bulan"
+website: "https://www.kitalulus.com/lowongan/detail/teknisi-listrik-knhi"
+lowongan_count: 1
+rata_gaji: 0
+rata_gaji_text: ""
 verifikasi_status: "belum_dicek"
 ---
