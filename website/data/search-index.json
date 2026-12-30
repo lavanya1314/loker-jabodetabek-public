@@ -40,6 +40,20 @@
     "date": "2026-12-15T04:54:36.418168+07:00"
   },
   {
+    "slug": "account-leader-pt-gajahsora-kapital-group-c41ce1e2",
+    "judul": "Account Leader",
+    "perusahaan": "PT Gajahsora Kapital Group",
+    "lokasi": "Jakarta Barat, DKI Jakarta",
+    "gaji": "",
+    "skills": [
+      "sales"
+    ],
+    "url": "https://www.kitalulus.com/lowongan/detail/account-leader-dkst",
+    "sumber": "www.kitalulus.com",
+    "badge": "BARU",
+    "date": "2026-12-30T19:29:44.807562+07:00"
+  },
+  {
     "slug": "account-officer-pt-sumberdaya-dian-mandiri-b580693b",
     "judul": "Account Officer",
     "perusahaan": "Pt Sumberdaya Dian Mandiri",
@@ -223,20 +237,6 @@
     "date": "2026-12-12T13:20:15.082033+07:00"
   },
   {
-    "slug": "admin-piutang-depok-pt-mitra-niaga-distribusindo-10999c46",
-    "judul": "ADMIN PIUTANG (DEPOK)",
-    "perusahaan": "PT MITRA NIAGA DISTRIBUSINDO",
-    "lokasi": "Kota Depok, Jawa Barat",
-    "gaji": "5.4 jt /bulan",
-    "skills": [
-      "sales"
-    ],
-    "url": "https://www.kitalulus.com/lowongan/detail/admin-account-recevaible-ar-depok-pg7j",
-    "sumber": "www.kitalulus.com",
-    "badge": "URGENT",
-    "date": "2026-11-29T12:48:43.392281+07:00"
-  },
-  {
     "slug": "admin-purchasing-arm-interior-286c8f4a",
     "judul": "Admin Purchasing",
     "perusahaan": "ARM Interior",
@@ -344,34 +344,6 @@
     "date": "2026-12-04T12:53:08.310909+07:00"
   },
   {
-    "slug": "bancassurance-life-consultant-bekasi-aia-indonesia-ec5e81cf",
-    "judul": "Bancassurance Life Consultant - Bekasi",
-    "perusahaan": "AIA Indonesia",
-    "lokasi": "Kota Bekasi, Jawa Barat",
-    "gaji": "4.3 jt /bulan",
-    "skills": [
-      "sales"
-    ],
-    "url": "https://www.kitalulus.com/lowongan/detail/bancassurance-life-consultant-bekasi-0til",
-    "sumber": "www.kitalulus.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T21:35:42.066308+07:00"
-  },
-  {
-    "slug": "bancassurance-life-consultant-cikarang-aia-indonesia-eec5caf4",
-    "judul": "Bancassurance Life Consultant - Cikarang",
-    "perusahaan": "AIA Indonesia",
-    "lokasi": "Kabupaten Bekasi, Jawa Barat",
-    "gaji": "4.3 jt /bulan",
-    "skills": [
-      "sales"
-    ],
-    "url": "https://www.kitalulus.com/lowongan/detail/bancassurance-life-consultant-cikarang-yojc",
-    "sumber": "www.kitalulus.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T21:35:42.066308+07:00"
-  },
-  {
     "slug": "barista-foh-hati-coffee-and-kitchen-pt-sehati-indonesia-maju-5d897362",
     "judul": "Barista & FOH - Hati Coffee and Kitchen",
     "perusahaan": "PT. Sehati Indonesia Maju",
@@ -458,21 +430,6 @@
     "date": "2026-12-29T20:15:35.371921+07:00"
   },
   {
-    "slug": "business-development-nolimit-indonesia-6c4cf268",
-    "judul": "Business Development",
-    "perusahaan": "Nolimit Indonesia",
-    "lokasi": "Jakarta Selatan, DKI Jakarta",
-    "gaji": "5.3 jt /bulan",
-    "skills": [
-      "sales",
-      "teams"
-    ],
-    "url": "https://glints.com/id/opportunities/jobs/business-development/84ac4fd3-5e87-43a6-ab53-6749003beaa0",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-29T12:48:43.392281+07:00"
-  },
-  {
     "slug": "business-development-renewal-intern-jakarta-kitalulus-791bb1e7",
     "judul": "Business Development Renewal Intern (Jakarta)",
     "perusahaan": "KitaLulus",
@@ -511,32 +468,6 @@
     "date": "2026-12-11T13:28:35.207531+07:00"
   },
   {
-    "slug": "content-strategy-manager-juang-58ffb87d",
-    "judul": "Content Strategy Manager",
-    "perusahaan": "JUANG",
-    "lokasi": "Jakarta Utara, DKI Jakarta",
-    "gaji": "5 jt /bulan",
-    "skills": [
-      "photoshop"
-    ],
-    "url": "https://glints.com/id/opportunities/jobs/content-strategy-manager/cc462674-04a9-479d-8d22-f4a3019ea4a2",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T21:35:42.066308+07:00"
-  },
-  {
-    "slug": "cook-asian-toko-mapo-3b7807cb",
-    "judul": "Cook (Asian)",
-    "perusahaan": "Toko Mapo",
-    "lokasi": "Kabupaten Tangerang, Banten",
-    "gaji": "",
-    "skills": [],
-    "url": "https://www.kitalulus.com/lowongan/detail/cook-asian-eem2",
-    "sumber": "www.kitalulus.com",
-    "badge": "BARU",
-    "date": "2026-11-28T21:35:42.066308+07:00"
-  },
-  {
     "slug": "cook-helper-pt-nuampol-group-sejahtera-ae198118",
     "judul": "Cook Helper",
     "perusahaan": "PT. NUAMPOL GROUP SEJAHTERA",
@@ -547,6 +478,18 @@
     "sumber": "glints.com",
     "badge": "URGENT",
     "date": "2026-12-26T18:24:51.091610+07:00"
+  },
+  {
+    "slug": "cook-kitchen-atu-dua-iga-16e0549c",
+    "judul": "Cook Kitchen",
+    "perusahaan": "Atu Dua Iga",
+    "lokasi": "Tangerang, Banten",
+    "gaji": "3.3 jt /bulan",
+    "skills": [],
+    "url": "https://glints.com/id/opportunities/jobs/cook-kitchen/bad882e8-2e96-4ea7-b8a2-8681e24ff370",
+    "sumber": "glints.com",
+    "badge": "URGENT",
+    "date": "2026-12-30T19:29:44.807562+07:00"
   },
   {
     "slug": "cook-penempatan-penyetan-cok-super-mall-karawaci-penyetan-cok-66137918",
@@ -776,18 +719,6 @@
     "date": "2026-12-17T18:24:14.511771+07:00"
   },
   {
-    "slug": "crew-store-lippo-cikarang-p-ayam-goreng-cabe-ijo-mas-hendy-162b22d8",
-    "judul": "Crew Store Lippo Cikarang (P)",
-    "perusahaan": "Ayam Goreng Cabe Ijo Mas Hendy",
-    "lokasi": "Bekasi, Jawa Barat",
-    "gaji": "2.5 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/crew-store-lippo-cikarang-p/c1f956fc-1902-47a4-9c7c-56ffa3a1ef11",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-29T12:48:43.392281+07:00"
-  },
-  {
     "slug": "crew-toko-chikyo-borobudur-karawaci-7a27587d",
     "judul": "Crew Toko",
     "perusahaan": "CHIKYO Borobudur Karawaci",
@@ -810,18 +741,6 @@
     "sumber": "www.kitalulus.com",
     "badge": "URGENT",
     "date": "2026-12-09T13:31:23.318890+07:00"
-  },
-  {
-    "slug": "customer-service-representative-expediheal-c7fe322a",
-    "judul": "Customer Service Representative",
-    "perusahaan": "Expediheal",
-    "lokasi": "Jakarta Utara, DKI Jakarta",
-    "gaji": "4 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/customer-service-representative/f268837b-de4c-413a-a9c0-411e499f304c",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-29T12:48:43.392281+07:00"
   },
   {
     "slug": "desk-collection-jakarta-timur-pt-nusapala-group-de4ddf06",
@@ -942,6 +861,30 @@
     "date": "2026-12-21T19:38:39.528929+07:00"
   },
   {
+    "slug": "duffee-duffee-34576ee0",
+    "judul": "Duffee",
+    "perusahaan": "Duffee",
+    "lokasi": "Tangerang, Banten",
+    "gaji": "4 jt /bulan",
+    "skills": [],
+    "url": "https://glints.com/id/opportunities/jobs/duffee/46ca5ba0-29e4-4631-b69f-084097b2636a",
+    "sumber": "glints.com",
+    "badge": "BARU",
+    "date": "2026-12-30T19:29:44.807562+07:00"
+  },
+  {
+    "slug": "duffee-duffee-ca8d9f8a",
+    "judul": "Duffee",
+    "perusahaan": "Duffee",
+    "lokasi": "Tangerang, Banten",
+    "gaji": "4 jt /bulan",
+    "skills": [],
+    "url": "https://glints.com/id/opportunities/jobs/duffee/9bf5be92-cd9c-4c8b-a28b-d634cd2d6f2f",
+    "sumber": "glints.com",
+    "badge": "URGENT",
+    "date": "2026-12-30T19:29:44.807562+07:00"
+  },
+  {
     "slug": "editor-video-beans-living-c51af69c",
     "judul": "Editor Video",
     "perusahaan": "Beans Living",
@@ -952,18 +895,6 @@
     "sumber": "glints.com",
     "badge": "BARU",
     "date": "2026-12-10T13:39:49.063816+07:00"
-  },
-  {
-    "slug": "event-account-executive-pt-qollabo-abadi-nusantara-9d614253",
-    "judul": "Event Account Executive",
-    "perusahaan": "PT. Qollabo Abadi Nusantara",
-    "lokasi": "Jakarta Pusat, DKI Jakarta",
-    "gaji": "",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/event-account-executive/149af7d9-6726-4740-ba88-b15b5d6ac3a3",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T21:35:42.066308+07:00"
   },
   {
     "slug": "field-sales-qris-soundbox-kerjaya-id-b68ffdad",
@@ -1046,20 +977,6 @@
     "sumber": "glints.com",
     "badge": "BARU",
     "date": "2026-12-26T18:24:51.091610+07:00"
-  },
-  {
-    "slug": "general-manager-rrex-international-logistik-71d18046",
-    "judul": "General Manager",
-    "perusahaan": "RREX International Logistik",
-    "lokasi": "Tangerang, Banten",
-    "gaji": "11 jt /bulan",
-    "skills": [
-      "teams"
-    ],
-    "url": "https://glints.com/id/opportunities/jobs/general-manager/a618f405-bc04-4f68-b0a8-fc02588fe32e",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T21:35:42.066308+07:00"
   },
   {
     "slug": "graphic-designer-editor-pt-bahagia-indo-persada-07cfc63d",
@@ -1559,20 +1476,6 @@
     "date": "2026-12-05T12:51:52.395635+07:00"
   },
   {
-    "slug": "marketing-pt-berjaya-makmur-sukses-indotama-29cd50af",
-    "judul": "Marketing",
-    "perusahaan": "PT Berjaya Makmur Sukses Indotama",
-    "lokasi": "Jakarta Pusat, DKI Jakarta",
-    "gaji": "4.5 jt /bulan",
-    "skills": [
-      "sales"
-    ],
-    "url": "https://glints.com/id/opportunities/jobs/marketing/5166b3b7-efde-4332-8818-896cf5e3ce30",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-29T12:48:43.392281+07:00"
-  },
-  {
     "slug": "mc-for-tiktok-live-streaming-english-speaker-fluent-in-english-doumi-0c4c0b13",
     "judul": "MC FOR TIKTOK LIVE STREAMING-ENGLISH SPEAKER (FLUENT IN ENGLISH)",
     "perusahaan": "DouMi",
@@ -1721,18 +1624,6 @@
     "date": "2026-12-05T12:51:52.395635+07:00"
   },
   {
-    "slug": "parttime-barista-mattea-social-space-065fd895",
-    "judul": "Parttime Barista",
-    "perusahaan": "Mattea Social Space",
-    "lokasi": "Jakarta Selatan, DKI Jakarta",
-    "gaji": "2.3 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/parttime-barista/28da6253-0980-46a3-aeae-b68200940d9d",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T21:35:42.066308+07:00"
-  },
-  {
     "slug": "parttime-english-teacher-biba-lumo-kids-bimbel-biruni-1b28a5e1",
     "judul": "(PartTime) English Teacher Biba Lumo Kids",
     "perusahaan": "Bimbel Biruni",
@@ -1743,18 +1634,6 @@
     "sumber": "www.kitalulus.com",
     "badge": "BARU",
     "date": "2026-12-15T04:54:36.418168+07:00"
-  },
-  {
-    "slug": "parttime-waiter-mattea-social-space-681aa92a",
-    "judul": "Parttime Waiter",
-    "perusahaan": "Mattea Social Space",
-    "lokasi": "Jakarta Selatan, DKI Jakarta",
-    "gaji": "2.1 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/parttime-waiter/3d9baef0-c290-45a7-bc1b-8ad3ff8f6a35",
-    "sumber": "glints.com",
-    "badge": "BARU",
-    "date": "2026-11-28T21:35:42.066308+07:00"
   },
   {
     "slug": "pathien-relationship-officer-dendi-chairul-605a1b26",
@@ -1791,21 +1670,6 @@
     "sumber": "glints.com",
     "badge": "BARU",
     "date": "2026-12-08T12:53:18.892257+07:00"
-  },
-  {
-    "slug": "personal-assistant-to-chief-executive-officer-nolimit-indonesia-7946ead2",
-    "judul": "Personal Assistant to Chief Executive Officer",
-    "perusahaan": "Nolimit Indonesia",
-    "lokasi": "Jakarta Selatan, DKI Jakarta",
-    "gaji": "6.3 jt /bulan",
-    "skills": [
-      "notion",
-      "teams"
-    ],
-    "url": "https://glints.com/id/opportunities/jobs/personal-assistant-to-chief-executive-officer/ac30cf7b-d6e3-40e1-a4c1-11e014a2c67f",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-29T12:48:43.392281+07:00"
   },
   {
     "slug": "pib-peb-operation-staff-pt-mora-jose-logistics-80bb04f9",
@@ -1887,6 +1751,20 @@
     "date": "2026-12-04T12:53:08.310909+07:00"
   },
   {
+    "slug": "restaurant-outlet-manager-atu-dua-iga-cba7f850",
+    "judul": "Restaurant Outlet Manager",
+    "perusahaan": "Atu Dua Iga",
+    "lokasi": "Tangerang, Banten",
+    "gaji": "6 jt /bulan",
+    "skills": [
+      "sales"
+    ],
+    "url": "https://glints.com/id/opportunities/jobs/restaurant-outlet-manager/e86f06ba-42f4-4d54-92c1-565da0816e8a",
+    "sumber": "glints.com",
+    "badge": "URGENT",
+    "date": "2026-12-30T19:29:44.807562+07:00"
+  },
+  {
     "slug": "retail-funding-training-program-jabodetabek-pt-bank-mega-tbk-f678391b",
     "judul": "Retail Funding Training Program (Jabodetabek)",
     "perusahaan": "PT Bank Mega Tbk",
@@ -1941,6 +1819,20 @@
     "date": "2026-12-12T13:20:15.082033+07:00"
   },
   {
+    "slug": "sales-area-jabodetabek-pt-integritas-dinamika-indonesia-923aaa00",
+    "judul": "Sales Area Jabodetabek",
+    "perusahaan": "PT Integritas Dinamika Indonesia",
+    "lokasi": "Jakarta Utara, DKI Jakarta",
+    "gaji": "6.3 jt /bulan",
+    "skills": [
+      "sales"
+    ],
+    "url": "https://www.kitalulus.com/lowongan/detail/sales-area-jabodetabek-dgbu",
+    "sumber": "www.kitalulus.com",
+    "badge": "URGENT",
+    "date": "2026-12-30T19:29:44.807562+07:00"
+  },
+  {
     "slug": "sales-canvassing-sparks-education-jabodetabek-sparks-sports-academy-c41205be",
     "judul": "Sales Canvassing - Sparks Education (JABODETABEK)",
     "perusahaan": "Sparks Sports Academy",
@@ -1967,18 +1859,6 @@
     "sumber": "www.kitalulus.com",
     "badge": "BARU",
     "date": "2026-11-30T16:52:47.959819+07:00"
-  },
-  {
-    "slug": "sales-counter-ivaro-cab-graha-raya-nusantara-sakti-group-2c43c06b",
-    "judul": "Sales Counter (IVARO) - Cab Graha Raya",
-    "perusahaan": "Nusantara Sakti Group",
-    "lokasi": "Tangerang Selatan, Banten",
-    "gaji": "4.2 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/sales-counter-ivaro-cab-graha-raya/dae9b8f4-11a9-43cc-abfd-2251d706f195",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T21:35:42.066308+07:00"
   },
   {
     "slug": "sales-engineer-factory-automation-pt-guna-karya-elektrik-5d1c46ef",
@@ -2469,18 +2349,6 @@
     "date": "2026-12-24T19:03:23.258774+07:00"
   },
   {
-    "slug": "staf-dapur-jianbing-heroes-11b21a6c",
-    "judul": "Staf Dapur",
-    "perusahaan": "Jianbing Heroes",
-    "lokasi": "Jakarta Utara, DKI Jakarta",
-    "gaji": "",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/staf-dapur/3e1ed909-93e3-406e-afdf-19310358468e",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-29T12:48:43.392281+07:00"
-  },
-  {
     "slug": "staf-finance-pt-bintang-sinaran-konstruksi-indonesia-fff63521",
     "judul": "Staf Finance",
     "perusahaan": "PT Bintang Sinaran Konstruksi Indonesia",
@@ -2627,18 +2495,6 @@
     "sumber": "glints.com",
     "badge": "BARU",
     "date": "2026-12-12T13:20:15.082033+07:00"
-  },
-  {
-    "slug": "store-manager-mattea-social-space-60f676e4",
-    "judul": "Store Manager",
-    "perusahaan": "Mattea Social Space",
-    "lokasi": "Jakarta Selatan, DKI Jakarta",
-    "gaji": "7 jt /bulan",
-    "skills": [],
-    "url": "https://glints.com/id/opportunities/jobs/store-manager/2f6861fa-bbbc-4594-8408-1ecd59f1912f",
-    "sumber": "glints.com",
-    "badge": "URGENT",
-    "date": "2026-11-28T21:35:42.066308+07:00"
   },
   {
     "slug": "store-restaurant-manager-f-b-quick-service-talentgo-2124d866",
@@ -2851,6 +2707,18 @@
     "sumber": "www.kitalulus.com",
     "badge": "URGENT",
     "date": "2026-12-08T12:53:18.892257+07:00"
+  },
+  {
+    "slug": "tiktok-host-live-entertaiment-female-non-hijab-pt-mega-byte-46a18f2d",
+    "judul": "Tiktok Host Live Entertaiment - Female (Non Hijab)",
+    "perusahaan": "PT MEGA BYTE",
+    "lokasi": "Jakarta Pusat, DKI Jakarta",
+    "gaji": "7.8 jt /bulan",
+    "skills": [],
+    "url": "https://www.kitalulus.com/lowongan/detail/tiktok-host-live-entertaiment-female-non-hijab-dwng",
+    "sumber": "www.kitalulus.com",
+    "badge": "URGENT",
+    "date": "2026-12-30T19:29:44.807562+07:00"
   },
   {
     "slug": "training-manager-host-trainer-pt-shania-fernando-commercial-c631d9c2",

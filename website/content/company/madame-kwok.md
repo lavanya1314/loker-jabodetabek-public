@@ -1,6 +1,6 @@
 ---
 title: "Madame Kwok"
-date: "2026-12-29T13:18:37.342390+00:00"
+date: "2026-12-30T12:33:01.441208+00:00"
 slug: "madame-kwok"
 nama: "Madame Kwok"
 logo_url: "/logos/barista-madame-kwok-077518d6.png"

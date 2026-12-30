@@ -1,6 +1,6 @@
 ---
 title: "Staffinc Recruitment Partner - Annisa H"
-date: "2026-12-29T13:18:37.332529+00:00"
+date: "2026-12-30T12:33:01.434259+00:00"
 slug: "staffinc-recruitment-partner-annisa-h"
 nama: "Staffinc Recruitment Partner - Annisa H"
 logo_url: "/logos/account-executive-ae-hifi-staffinc-recruitment-partner-annisa-h-66b31f21.png"

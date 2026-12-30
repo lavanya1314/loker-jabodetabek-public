@@ -1,6 +1,6 @@
 ---
 title: "PT INDOVIKAS CAKRAWALA KONSULTAS"
-date: "2026-12-29T13:18:37.351910+00:00"
+date: "2026-12-30T12:33:01.447261+00:00"
 slug: "pt-indovikas-cakrawala-konsultas"
 nama: "PT INDOVIKAS CAKRAWALA KONSULTAS"
 logo_url: "/logos/document-controller-inspection-acceptance-documentation-pt-indovikas-c-bb6e5a48.png"

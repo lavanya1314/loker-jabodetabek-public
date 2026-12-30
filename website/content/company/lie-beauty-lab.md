@@ -1,6 +1,6 @@
 ---
 title: "Lie Beauty Lab"
-date: "2026-12-29T13:18:37.365220+00:00"
+date: "2026-12-30T12:33:01.455961+00:00"
 slug: "lie-beauty-lab"
 nama: "Lie Beauty Lab"
 logo_url: "/logos/live-stream-lie-beauty-lab-611b53c6.png"

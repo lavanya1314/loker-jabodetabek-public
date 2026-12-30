@@ -1,6 +1,6 @@
 ---
 title: "Mixue Taman Holis Indah (CV BANGUN KARUNIA BERSAMA)"
-date: "2026-12-29T13:18:37.342661+00:00"
+date: "2026-12-30T12:33:01.441481+00:00"
 slug: "mixue-taman-holis-indah-cv-bangun-karunia-bersama"
 nama: "Mixue Taman Holis Indah (CV BANGUN KARUNIA BERSAMA)"
 logo_url: "/logos/berkarir-tanpa-pengalaman-gabung-jadi-kasir-tianlala-ciracas-mixue-tam-2e8c538c.png"

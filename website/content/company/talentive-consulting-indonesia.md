@@ -1,6 +1,6 @@
 ---
 title: "Talentive Consulting Indonesia"
-date: "2026-12-29T13:18:37.388436+00:00"
+date: "2026-12-30T12:33:01.475261+00:00"
 slug: "talentive-consulting-indonesia"
 nama: "Talentive Consulting Indonesia"
 logo_url: "/logos/teknisi-listrik-gudang-motor-listrik-bss-jakarta-tangerang-talentive-c-4dcbccaa.png"

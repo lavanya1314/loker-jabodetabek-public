@@ -1,6 +1,6 @@
 ---
 title: "PT Bumi Daya Plaza"
-date: "2026-12-29T13:18:37.379258+00:00"
+date: "2026-12-30T12:33:01.467560+00:00"
 slug: "pt-bumi-daya-plaza"
 nama: "PT Bumi Daya Plaza"
 logo_url: "/logos/sekretaris-pt-bumi-daya-plaza-868ca0a9.png"

@@ -1,6 +1,6 @@
 ---
 title: "Syane Beauty Bar"
-date: "2026-12-29T13:18:37.340536+00:00"
+date: "2026-12-30T12:33:01.440311+00:00"
 slug: "syane-beauty-bar"
 nama: "Syane Beauty Bar"
 logo_url: "/logos/assistant-hair-stylist-berpengalaman-syane-beauty-bar-a67c509d.png"

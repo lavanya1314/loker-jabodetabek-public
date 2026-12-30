@@ -1,6 +1,6 @@
 ---
 title: "PT ASIETEX"
-date: "2026-12-29T13:18:37.387206+00:00"
+date: "2026-12-30T12:33:01.474144+00:00"
 slug: "pt-asietex"
 nama: "PT ASIETEX"
 logo_url: "/logos/tax-specialist-pt-asietex-0b98497c.png"

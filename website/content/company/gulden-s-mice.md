@@ -1,6 +1,6 @@
 ---
 title: "Gulden's Mice"
-date: "2026-12-29T13:18:37.348315+00:00"
+date: "2026-12-30T12:33:01.445560+00:00"
 slug: "gulden-s-mice"
 nama: "Gulden's Mice"
 logo_url: "/logos/crew-outlet-jakarta-barat-mall-daan-mogot-gulden-s-mice-774a1a30.png"
