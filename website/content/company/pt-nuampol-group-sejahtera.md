@@ -1,6 +1,6 @@
 ---
 title: "PT. NUAMPOL GROUP SEJAHTERA"
-date: "2026-12-30T12:33:01.442622+00:00"
+date: "2026-12-31T12:54:05.577686+00:00"
 slug: "pt-nuampol-group-sejahtera"
 nama: "PT. NUAMPOL GROUP SEJAHTERA"
 logo_url: "/logos/cook-helper-pt-nuampol-group-sejahtera-ae198118.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Texmura"
-date: "2026-12-30T12:33:01.453215+00:00"
+date: "2026-12-31T12:54:05.591814+00:00"
 slug: "pt-texmura"
 nama: "PT Texmura"
 logo_url: "/logos/internship-site-engineer-pt-texmura-4edd0b65.jpg"

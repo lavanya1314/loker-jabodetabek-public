@@ -1,6 +1,6 @@
 ---
 title: "PT Pesta Pora Abadi (Mie Gacoan)"
-date: "2026-12-30T12:33:01.448099+00:00"
+date: "2026-12-31T12:54:05.585059+00:00"
 slug: "pt-pesta-pora-abadi-mie-gacoan"
 nama: "PT Pesta Pora Abadi (Mie Gacoan)"
 logo_url: "/logos/floor-leader-bogor-kp-warnasari-barat-pt-pesta-pora-abadi-mie-gacoan-cc026155.png"

@@ -1,6 +1,6 @@
 ---
 title: "Geely Wonder"
-date: "2026-12-30T12:33:01.465247+00:00"
+date: "2026-12-31T12:54:05.605532+00:00"
 slug: "geely-wonder"
 nama: "Geely Wonder"
 logo_url: "/logos/sales-mobil-geely-alam-sutera-geely-wonder-3fd40d47.png"

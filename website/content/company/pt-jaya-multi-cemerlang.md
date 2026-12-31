@@ -1,6 +1,6 @@
 ---
 title: "PT JAYA MULTI CEMERLANG"
-date: "2026-12-30T12:33:01.469696+00:00"
+date: "2026-12-31T12:54:05.610803+00:00"
 slug: "pt-jaya-multi-cemerlang"
 nama: "PT JAYA MULTI CEMERLANG"
 logo_url: "/logos/staf-gudang-pt-jaya-multi-cemerlang-c8c6df3d.png"

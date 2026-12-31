@@ -1,6 +1,6 @@
 ---
 title: "Romaju Persona Unggul"
-date: "2026-12-30T12:33:01.449567+00:00"
+date: "2026-12-31T12:54:05.587115+00:00"
 slug: "romaju-persona-unggul"
 nama: "Romaju Persona Unggul"
 logo_url: "/logos/helper-logistik-romaju-persona-unggul-2e37ec4c.png"

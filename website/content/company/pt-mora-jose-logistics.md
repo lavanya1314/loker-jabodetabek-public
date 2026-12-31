@@ -1,6 +1,6 @@
 ---
 title: "PT Mora Jose Logistics"
-date: "2026-12-30T12:33:01.460175+00:00"
+date: "2026-12-31T12:54:05.600833+00:00"
 slug: "pt-mora-jose-logistics"
 nama: "PT Mora Jose Logistics"
 logo_url: "/logos/pib-peb-operation-staff-pt-mora-jose-logistics-80bb04f9.png"

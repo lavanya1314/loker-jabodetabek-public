@@ -1,6 +1,6 @@
 ---
 title: "PT Bahagia Jaya Kharisma"
-date: "2026-12-30T12:33:01.452954+00:00"
+date: "2026-12-31T12:54:05.591471+00:00"
 slug: "pt-bahagia-jaya-kharisma"
 nama: "PT Bahagia Jaya Kharisma"
 logo_url: "/logos/human-resources-hr-coordinator-pt-bahagia-jaya-kharisma-5872d73a.png"
