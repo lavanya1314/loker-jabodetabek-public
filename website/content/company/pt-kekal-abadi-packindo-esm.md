@@ -1,6 +1,6 @@
 ---
 title: "PT Kekal Abadi Packindo (ESM)"
-date: "2026-12-31T12:54:05.611428+00:00"
+date: "2027-01-01T13:23:24.928956+00:00"
 slug: "pt-kekal-abadi-packindo-esm"
 nama: "PT Kekal Abadi Packindo (ESM)"
 logo_url: "/logos/staff-admin-faktur-pt-kekal-abadi-packindo-esm-37961dd7.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Artha Kreasi Utama"
-date: "2026-12-31T12:54:05.589352+00:00"
+date: "2027-01-01T13:23:24.912549+00:00"
 slug: "pt-artha-kreasi-utama"
 nama: "PT Artha Kreasi Utama"
 logo_url: "/logos/host-live-streaming-pt-artha-kreasi-utama-86471af3.png"

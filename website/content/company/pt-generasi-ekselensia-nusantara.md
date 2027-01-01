@@ -1,6 +1,6 @@
 ---
 title: "PT Generasi Ekselensia Nusantara"
-date: "2026-12-31T12:54:05.603928+00:00"
+date: "2027-01-01T13:23:24.923504+00:00"
 slug: "pt-generasi-ekselensia-nusantara"
 nama: "PT Generasi Ekselensia Nusantara"
 logo_url: "/logos/sales-executive-b2b-pt-generasi-ekselensia-nusantara-20f9f9a7.jpg"

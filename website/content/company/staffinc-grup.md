@@ -1,6 +1,6 @@
 ---
 title: "Staffinc Grup"
-date: "2026-12-31T12:54:05.600745+00:00"
+date: "2027-01-01T13:23:24.921078+00:00"
 slug: "staffinc-grup"
 nama: "Staffinc Grup"
 logo_url: "/logos/petugas-x-ray-building-staffinc-grup-98fbfc20.png"

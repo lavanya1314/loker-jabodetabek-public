@@ -1,6 +1,6 @@
 ---
 title: "My Style"
-date: "2026-12-31T12:54:05.609512+00:00"
+date: "2027-01-01T13:23:24.927540+00:00"
 slug: "my-style"
 nama: "My Style"
 logo_url: "/logos/shopkeeper-cashier-millenium-mall-jakarta-my-style-d1bd96b8.png"

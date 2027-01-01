@@ -1,6 +1,6 @@
 ---
 title: "PT. PUTRA MANDIRI PERKASA INDONESIA"
-date: "2026-12-31T12:54:05.604965+00:00"
+date: "2027-01-01T13:23:24.924221+00:00"
 slug: "pt-putra-mandiri-perkasa-indonesia"
 nama: "PT. PUTRA MANDIRI PERKASA INDONESIA"
 logo_url: "/logos/sales-manager-pt-putra-mandiri-perkasa-indonesia-ea46d307.jpg"

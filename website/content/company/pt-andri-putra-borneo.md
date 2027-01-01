@@ -1,6 +1,6 @@
 ---
 title: "PT Andri Putra Borneo"
-date: "2026-12-31T12:54:05.585405+00:00"
+date: "2027-01-01T13:23:24.909609+00:00"
 slug: "pt-andri-putra-borneo"
 nama: "PT Andri Putra Borneo"
 logo_url: "/logos/freelance-marketing-pameran-pt-andri-putra-borneo-0547ce3e.png"

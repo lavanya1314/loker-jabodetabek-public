@@ -1,6 +1,6 @@
 ---
 title: "BBT Creative"
-date: "2026-12-31T12:54:05.588735+00:00"
+date: "2027-01-01T13:23:24.912066+00:00"
 slug: "bbt-creative"
 nama: "BBT Creative"
 logo_url: "/logos/host-live-streaming-bbt-creative-0a6d5b62.jpg"

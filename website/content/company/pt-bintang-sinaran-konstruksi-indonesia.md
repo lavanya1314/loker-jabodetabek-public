@@ -1,6 +1,6 @@
 ---
 title: "PT Bintang Sinaran Konstruksi Indonesia"
-date: "2026-12-31T12:54:05.610492+00:00"
+date: "2027-01-01T13:23:24.928240+00:00"
 slug: "pt-bintang-sinaran-konstruksi-indonesia"
 nama: "PT Bintang Sinaran Konstruksi Indonesia"
 logo_url: "/logos/staf-finance-pt-bintang-sinaran-konstruksi-indonesia-fff63521.jpg"

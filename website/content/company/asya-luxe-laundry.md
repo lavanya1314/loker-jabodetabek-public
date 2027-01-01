@@ -1,6 +1,6 @@
 ---
 title: "Asya Luxe Laundry"
-date: "2026-12-31T12:54:05.595192+00:00"
+date: "2027-01-01T13:23:24.916771+00:00"
 slug: "asya-luxe-laundry"
 nama: "Asya Luxe Laundry"
 logo_url: "/logos/laundry-staff-ragajaya-asya-luxe-laundry-99930a26.png"

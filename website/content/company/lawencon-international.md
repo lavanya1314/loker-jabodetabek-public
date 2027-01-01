@@ -1,6 +1,6 @@
 ---
 title: "Lawencon International"
-date: "2026-12-31T12:54:05.592843+00:00"
+date: "2027-01-01T13:23:24.914985+00:00"
 slug: "lawencon-international"
 nama: "Lawencon International"
 logo_url: "/logos/junior-hris-functional-consultant-lawencon-international-66ff550e.png"

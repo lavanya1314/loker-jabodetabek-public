@@ -1,6 +1,6 @@
 ---
 title: "PT Padma Raharja Sentosa"
-date: "2026-12-31T12:54:05.609833+00:00"
+date: "2027-01-01T13:23:24.927791+00:00"
 slug: "pt-padma-raharja-sentosa"
 nama: "PT Padma Raharja Sentosa"
 logo_url: "/logos/spesialist-perbankan-tele-credit-card-kta-jakarta-barat-pt-padma-rahar-30bec33b.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Baraka Sarana Tama"
-date: "2026-12-31T12:54:05.596174+00:00"
+date: "2027-01-01T13:23:24.917497+00:00"
 slug: "pt-baraka-sarana-tama"
 nama: "PT Baraka Sarana Tama"
 logo_url: "/logos/management-trainee-head-of-branch-operations-pt-baraka-sarana-tama-63b21035.png"

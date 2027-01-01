@@ -1,6 +1,6 @@
 ---
 title: "PT Gajahsora Kapital Group"
-date: "2026-12-31T12:54:05.567280+00:00"
+date: "2027-01-01T13:23:24.837157+00:00"
 slug: "pt-gajahsora-kapital-group"
 nama: "PT Gajahsora Kapital Group"
 logo_url: "/logos/account-leader-pt-gajahsora-kapital-group-c41ce1e2.png"

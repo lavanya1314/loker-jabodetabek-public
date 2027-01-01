@@ -1,6 +1,6 @@
 ---
 title: "PT Garuda Escamas Surabaya"
-date: "2026-12-31T12:54:05.598776+00:00"
+date: "2027-01-01T13:23:24.919360+00:00"
 slug: "pt-garuda-escamas-surabaya"
 nama: "PT Garuda Escamas Surabaya"
 logo_url: "/logos/office-boy-pt-garuda-escamas-surabaya-0c00409d.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "Gama Culinary"
-date: "2026-12-31T12:54:05.600449+00:00"
+date: "2027-01-01T13:23:24.920848+00:00"
 slug: "gama-culinary"
 nama: "Gama Culinary"
 logo_url: "/logos/people-development-gama-culinary-bceee59d.png"

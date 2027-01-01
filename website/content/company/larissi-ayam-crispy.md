@@ -1,6 +1,6 @@
 ---
 title: "Larissi Ayam Crispy"
-date: "2026-12-31T12:54:05.581581+00:00"
+date: "2027-01-01T13:23:24.906557+00:00"
 slug: "larissi-ayam-crispy"
 nama: "Larissi Ayam Crispy"
 logo_url: "/logos/crew-outlet-larissi-ayam-crispy-ca9adeec.png"

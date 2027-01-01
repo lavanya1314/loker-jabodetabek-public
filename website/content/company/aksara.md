@@ -1,6 +1,6 @@
 ---
 title: "AKSARA"
-date: "2026-12-31T12:54:05.605830+00:00"
+date: "2027-01-01T13:23:24.924923+00:00"
 slug: "aksara"
 nama: "AKSARA"
 logo_url: "/logos/sales-performance-aksara-7fd8430f.jpg"

@@ -1,6 +1,6 @@
 ---
 title: "Pt.Isg"
-date: "2026-12-31T12:54:05.572951+00:00"
+date: "2027-01-01T13:23:24.840723+00:00"
 slug: "pt-isg"
 nama: "Pt.Isg"
 logo_url: "/logos/administrator-hr-pt-isg-c63dbbd2.png"
