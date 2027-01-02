@@ -1,6 +1,6 @@
 ---
 title: "PT Pusat Gadai Indonesia"
-date: "2027-01-01T13:23:24.919632+00:00"
+date: "2027-01-02T11:58:29.162378+00:00"
 slug: "pt-pusat-gadai-indonesia"
 nama: "PT Pusat Gadai Indonesia"
 logo_url: "/logos/operator-cctv-malam-pt-pusat-gadai-indonesia-e4fbdd6a.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Altaf Digdaya Indonesia (Cave Men's Grooming)"
-date: "2027-01-01T13:23:24.925394+00:00"
+date: "2027-01-02T11:58:29.166268+00:00"
 slug: "pt-altaf-digdaya-indonesia-cave-men-s-grooming"
 nama: "PT Altaf Digdaya Indonesia (Cave Men's Grooming)"
 logo_url: "/logos/sales-promotion-boy-girl-daily-worker-pt-altaf-digdaya-indonesia-cave--93345a50.png"

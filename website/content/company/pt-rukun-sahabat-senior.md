@@ -1,6 +1,6 @@
 ---
 title: "PT. RUKUN Sahabat Senior"
-date: "2027-01-01T13:23:24.839800+00:00"
+date: "2027-01-02T11:58:29.148173+00:00"
 slug: "pt-rukun-sahabat-senior"
 nama: "PT. RUKUN Sahabat Senior"
 logo_url: "/logos/admin-intern-pt-rukun-sahabat-senior-fff950bb.jpg"

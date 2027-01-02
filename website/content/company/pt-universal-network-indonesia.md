@@ -1,6 +1,6 @@
 ---
 title: "PT Universal Network Indonesia"
-date: "2027-01-01T13:23:24.840016+00:00"
+date: "2027-01-02T11:58:29.148386+00:00"
 slug: "pt-universal-network-indonesia"
 nama: "PT Universal Network Indonesia"
 logo_url: "/logos/admin-online-pt-universal-network-indonesia-a2a518fe.png"

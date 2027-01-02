@@ -1,6 +1,6 @@
 ---
 title: "Duffee"
-date: "2027-01-01T13:23:24.908756+00:00"
+date: "2027-01-02T11:58:29.154695+00:00"
 slug: "duffee"
 nama: "Duffee"
 logo_url: "/logos/duffee-duffee-34576ee0.png"

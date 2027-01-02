@@ -1,6 +1,6 @@
 ---
 title: "Porto Indonesia Sejahtera"
-date: "2027-01-01T13:23:24.904503+00:00"
+date: "2027-01-02T11:58:29.151852+00:00"
 slug: "porto-indonesia-sejahtera"
 nama: "Porto Indonesia Sejahtera"
 logo_url: "/logos/cost-accounting-intern-porto-indonesia-sejahtera-28380e29.png"

@@ -1,6 +1,6 @@
 ---
 title: "PT Avatar Solusi Digital"
-date: "2027-01-01T13:23:24.914725+00:00"
+date: "2027-01-02T11:58:29.158996+00:00"
 slug: "pt-avatar-solusi-digital"
 nama: "PT Avatar Solusi Digital"
 logo_url: "/logos/it-support-event-ipos-pt-avatar-solusi-digital-7e258744.jpg"

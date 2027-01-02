@@ -1,6 +1,6 @@
 ---
 title: "PT TIANYI TEKNOLOGI INDONESIA"
-date: "2027-01-01T13:23:24.920617+00:00"
+date: "2027-01-02T11:58:29.163012+00:00"
 slug: "pt-tianyi-teknologi-indonesia"
 nama: "PT TIANYI TEKNOLOGI INDONESIA"
 logo_url: "/logos/penerjemah-mandarin-pt-tianyi-teknologi-indonesia-4668275f.jpg"

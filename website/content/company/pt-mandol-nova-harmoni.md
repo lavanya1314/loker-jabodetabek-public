@@ -1,6 +1,6 @@
 ---
 title: "PT Mandol Nova Harmoni"
-date: "2027-01-01T13:23:24.904770+00:00"
+date: "2027-01-02T11:58:29.152016+00:00"
 slug: "pt-mandol-nova-harmoni"
 nama: "PT Mandol Nova Harmoni"
 logo_url: "/logos/craetive-content-designer-pt-mandol-nova-harmoni-631d7040.png"

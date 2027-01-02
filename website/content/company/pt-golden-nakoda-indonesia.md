@@ -1,6 +1,6 @@
 ---
 title: "PT Golden Nakoda Indonesia"
-date: "2027-01-01T13:23:24.913260+00:00"
+date: "2027-01-02T11:58:29.157936+00:00"
 slug: "pt-golden-nakoda-indonesia"
 nama: "PT Golden Nakoda Indonesia"
 logo_url: "/logos/host-streamer-pt-golden-nakoda-indonesia-ae765284.jpg"

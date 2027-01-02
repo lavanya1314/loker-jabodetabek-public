@@ -1,6 +1,6 @@
 ---
 title: "PT Kahaptex Textile"
-date: "2027-01-01T13:23:24.933662+00:00"
+date: "2027-01-02T11:58:29.171883+00:00"
 slug: "pt-kahaptex-textile"
 nama: "PT Kahaptex Textile"
 logo_url: "/logos/teknisi-listrik-pt-kahaptex-textile-d48ec900.png"

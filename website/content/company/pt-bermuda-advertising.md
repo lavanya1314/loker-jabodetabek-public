@@ -1,6 +1,6 @@
 ---
 title: "PT Bermuda Advertising"
-date: "2027-01-01T13:23:24.918877+00:00"
+date: "2027-01-02T11:58:29.161861+00:00"
 slug: "pt-bermuda-advertising"
 nama: "PT Bermuda Advertising"
 logo_url: "/logos/merchant-development-officer-mdo-shopee-paylater-pt-bermuda-advertisin-26978d7a.jpg"

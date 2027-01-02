@@ -1,6 +1,6 @@
 ---
 title: "Transnusa Indah Logistics"
-date: "2027-01-01T13:23:24.928733+00:00"
+date: "2027-01-02T11:58:29.168673+00:00"
 slug: "transnusa-indah-logistics"
 nama: "Transnusa Indah Logistics"
 logo_url: "/logos/staf-gudang-transnusa-indah-logistics-cba33a3f.png"

@@ -1,6 +1,6 @@
 ---
 title: "Serumah Bangunan"
-date: "2027-01-01T13:23:24.840480+00:00"
+date: "2027-01-02T11:58:29.148720+00:00"
 slug: "serumah-bangunan"
 nama: "Serumah Bangunan"
 logo_url: "/logos/admin-retur-serumah-bangunan-e8c9c85c.png"

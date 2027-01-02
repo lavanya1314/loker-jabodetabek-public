@@ -1,6 +1,6 @@
 ---
 title: "PT. MULIA KNITTING FACTORY"
-date: "2027-01-01T13:23:24.911591+00:00"
+date: "2027-01-02T11:58:29.156706+00:00"
 slug: "pt-mulia-knitting-factory"
 nama: "PT. MULIA KNITTING FACTORY"
 logo_url: "/logos/host-live-non-hijab-jakarta-barat-pt-mulia-knitting-factory-74e77ed7.png"

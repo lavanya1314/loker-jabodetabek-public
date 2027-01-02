@@ -1,6 +1,6 @@
 ---
 title: "PT Swakarya Insan Mandiri (Inhouse Recruitment)"
-date: "2027-01-01T13:23:24.922504+00:00"
+date: "2027-01-02T11:58:29.164310+00:00"
 slug: "pt-swakarya-insan-mandiri-inhouse-recruitment"
 nama: "PT Swakarya Insan Mandiri (Inhouse Recruitment)"
 logo_url: "/logos/retention-executive-agent-parung-pt-swakarya-insan-mandiri-inhouse-rec-7c933bae.jpg"

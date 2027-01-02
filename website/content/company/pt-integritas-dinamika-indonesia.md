@@ -1,6 +1,6 @@
 ---
 title: "PT Integritas Dinamika Indonesia"
-date: "2027-01-01T13:23:24.923244+00:00"
+date: "2027-01-02T11:58:29.164827+00:00"
 slug: "pt-integritas-dinamika-indonesia"
 nama: "PT Integritas Dinamika Indonesia"
 logo_url: "/logos/sales-area-jabodetabek-pt-integritas-dinamika-indonesia-923aaa00.jpg"

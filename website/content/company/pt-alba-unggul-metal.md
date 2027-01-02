@@ -1,6 +1,6 @@
 ---
 title: "PT Alba Unggul Metal"
-date: "2027-01-01T13:23:24.923732+00:00"
+date: "2027-01-02T11:58:29.165147+00:00"
 slug: "pt-alba-unggul-metal"
 nama: "PT Alba Unggul Metal"
 logo_url: "/logos/sales-executive-furniture-pt-alba-unggul-metal-493db50d.png"
